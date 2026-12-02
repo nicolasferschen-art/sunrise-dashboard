@@ -312,7 +312,7 @@
       }
     ],
     "nav_per_share_prev": 221.86,
-    "nav_prev": 164751898.53,
+    "nav_prev": 166429293.2,
     "price_history": [
       {
         "date": "2026-10-01",
@@ -339,54 +339,61 @@
         "note": "Heute (Inventarblatt)"
       }
     ],
+    "changes": {
+      "added": [],
+      "removed": [],
+      "increased": [],
+      "decreased": [],
+      "date_prev": null
+    },
     "prev_holdings": [
       {
         "isin": "AT000000ETS9",
         "name": "EURO TELESITES AG INH.",
-        "mv_eur": 404746.95,
-        "pl": 42343.82,
+        "mv_eur": 391042.2,
+        "pl": 28639.07,
         "qty": null
       },
       {
         "isin": "AT000000STR1",
         "name": "STRABAG SE AKT. O.N.",
-        "mv_eur": 1897218.4,
-        "pl": 1250837.34,
+        "mv_eur": 1907917.0,
+        "pl": 1261535.94,
         "qty": null
       },
       {
         "isin": "AT00000AMAG3",
         "name": "AMAG AUSTRIA METALL",
-        "mv_eur": 158616.6,
-        "pl": 8241.51,
+        "mv_eur": 161466.0,
+        "pl": 11090.91,
         "qty": null
       },
       {
         "isin": "AT00000FACC2",
         "name": "FACC AG AKT. O.N.",
-        "mv_eur": 413579.82,
-        "pl": 209773.99,
+        "mv_eur": 424844.64,
+        "pl": 221038.81,
         "qty": null
       },
       {
         "isin": "AT00000VIE62",
         "name": "FLUGHAFEN WIEN AKT. O.N.",
-        "mv_eur": 526900.0,
-        "pl": 135348.81,
+        "mv_eur": 541653.2,
+        "pl": 150102.01,
         "qty": null
       },
       {
         "isin": "AT0000606306",
         "name": "RAIFF.BK.INT. AG INH.AKT.",
-        "mv_eur": 4477837.35,
-        "pl": 3187690.5,
+        "mv_eur": 4481674.4,
+        "pl": 3191527.55,
         "qty": null
       },
       {
         "isin": "AT0000609607",
         "name": "PORR AG /STM",
-        "mv_eur": 418234.4,
-        "pl": 223639.6,
+        "mv_eur": 417642.0,
+        "pl": 223047.2,
         "qty": null
       },
       {
@@ -399,57 +406,57 @@
       {
         "isin": "AT0000641352",
         "name": "CA IMMO.ANL.AG AKT. O.N.",
-        "mv_eur": 505864.7,
-        "pl": -199728.35,
+        "mv_eur": 491780.3,
+        "pl": -213812.75,
         "qty": null
       },
       {
         "isin": "AT0000652011",
         "name": "ERSTE GROUP BK ST.AKT.ON",
-        "mv_eur": 8076464.0,
-        "pl": 6154672.22,
+        "mv_eur": 8165379.2,
+        "pl": 6243587.42,
         "qty": null
       },
       {
         "isin": "AT0000720008",
         "name": "TELEKOM AUSTRIA AKT. O.N.",
-        "mv_eur": 3955560.96,
-        "pl": 183749.61,
+        "mv_eur": 4041138.0,
+        "pl": 269326.65,
         "qty": null
       },
       {
         "isin": "AT0000730007",
         "name": "ANDRITZ AKT.O.N.",
-        "mv_eur": 1045967.0,
-        "pl": 439983.28,
+        "mv_eur": 1057838.0,
+        "pl": 451854.28,
         "qty": null
       },
       {
         "isin": "AT0000741053",
         "name": "EVN STAMMAKT. O.N.",
-        "mv_eur": 734500.35,
-        "pl": 283345.6,
+        "mv_eur": 741760.65,
+        "pl": 290605.9,
         "qty": null
       },
       {
         "isin": "AT0000743059",
         "name": "OMV AG  AKT. O.N.",
-        "mv_eur": 4946650.8,
-        "pl": 1724565.33,
+        "mv_eur": 5015860.2,
+        "pl": 1793774.73,
         "qty": null
       },
       {
         "isin": "AT0000746409",
         "name": "VERBUND KAT.A O.N.",
-        "mv_eur": 3938795.1,
-        "pl": 539478.29,
+        "mv_eur": 3955699.8,
+        "pl": 556382.99,
         "qty": null
       },
       {
         "isin": "AT0000758305",
         "name": "PALFINGER AKT.O.N.",
-        "mv_eur": 264938.1,
-        "pl": -25042.76,
+        "mv_eur": 264445.65,
+        "pl": -25535.21,
         "qty": null
       },
       {
@@ -462,71 +469,71 @@
       {
         "isin": "AT0000818802",
         "name": "DO + CO. AKT. O.N.",
-        "mv_eur": 544279.5,
-        "pl": 298251.98,
+        "mv_eur": 545481.0,
+        "pl": 299453.48,
         "qty": null
       },
       {
         "isin": "AT0000821103",
         "name": "UNIQA INS GROUP /STM",
-        "mv_eur": 1488240.78,
-        "pl": 894928.56,
+        "mv_eur": 1555674.24,
+        "pl": 962362.02,
         "qty": null
       },
       {
         "isin": "AT0000831706",
         "name": "WIENERBERGER AKT.O.N.",
-        "mv_eur": 195779.2,
-        "pl": -113245.16,
+        "mv_eur": 190326.8,
+        "pl": -118697.56,
         "qty": null
       },
       {
         "isin": "AT0000837307",
         "name": "ZUMTOBEL GROUP /INH",
-        "mv_eur": 102977.21,
-        "pl": -89605.92,
+        "mv_eur": 105397.04,
+        "pl": -87186.09,
         "qty": null
       },
       {
         "isin": "AT0000908504",
         "name": "VIENNA INSURANCE ST.O.N.",
-        "mv_eur": 2519731.5,
-        "pl": 1746227.26,
+        "mv_eur": 2766418.5,
+        "pl": 1992914.26,
         "qty": null
       },
       {
         "isin": "AT0000922554",
         "name": "ROSENBAUER INT. AKT.O.N.",
-        "mv_eur": 494537.4,
-        "pl": 120391.53,
+        "mv_eur": 505650.6,
+        "pl": 131504.73,
         "qty": null
       },
       {
         "isin": "AT0000937503",
         "name": "VOESTALPINE AG AKT. O.N.",
-        "mv_eur": 1010731.38,
-        "pl": 31753.68,
+        "mv_eur": 1016117.16,
+        "pl": 37139.46,
         "qty": null
       },
       {
         "isin": "AT0000938204",
         "name": "MAYR-MELNHOF AKT. O.N.",
-        "mv_eur": 362701.2,
-        "pl": -172720.42,
+        "mv_eur": 356811.6,
+        "pl": -178610.02,
         "qty": null
       },
       {
         "isin": "AT0000946652",
         "name": "SBO AG EUR 1,-",
-        "mv_eur": 248095.65,
-        "pl": -82853.97,
+        "mv_eur": 246819.0,
+        "pl": -84130.62,
         "qty": null
       },
       {
         "isin": "AT0000969985",
         "name": "AT+S AUST. TECH.SYS.O.N.",
-        "mv_eur": 926205.0,
-        "pl": 706480.61,
+        "mv_eur": 968545.8,
+        "pl": 748821.41,
         "qty": null
       },
       {
@@ -539,8 +546,8 @@
       {
         "isin": "AT0000A3EPA4",
         "name": "AMS-OSRAM AG AKT O.N.",
-        "mv_eur": 273191.43,
-        "pl": -83072.77,
+        "mv_eur": 269212.42,
+        "pl": -86410.43,
         "qty": null
       },
       {
@@ -553,1716 +560,1723 @@
       {
         "isin": "AT0000APOST4",
         "name": "POST AG AKT.O.N.",
-        "mv_eur": 515812.85,
-        "pl": -87574.27,
+        "mv_eur": 523264.4,
+        "pl": -80122.72,
         "qty": null
       },
       {
         "isin": "AT0000BAWAG2",
         "name": "BAWAG GROUP AG AKT",
-        "mv_eur": 3472359.0,
-        "pl": 2858679.06,
+        "mv_eur": 3461004.0,
+        "pl": 2847324.06,
         "qty": null
       },
       {
         "isin": "AT0000KTMI02",
         "name": "BAJAJ MOBILITY AKT O.N.",
-        "mv_eur": 385588.35,
-        "pl": -30070.51,
+        "mv_eur": 388308.55,
+        "pl": -27350.31,
         "qty": null
       },
       {
         "isin": "AT000AGRANA3",
         "name": "AGRANA BET.AG AKT.O.N.",
-        "mv_eur": 484193.7,
-        "pl": -150393.93,
+        "mv_eur": 486336.15,
+        "pl": -148251.48,
         "qty": null
       },
       {
         "isin": "AT000KAPSCH9",
         "name": "KAPSCH TRAFFIC COM AG O.N.",
-        "mv_eur": 24110.02,
-        "pl": -62655.74,
+        "mv_eur": 25772.78,
+        "pl": -60992.98,
         "qty": null
       },
       {
         "isin": "ATFREQUENT09",
         "name": "FREQUENTIS AG AKT",
-        "mv_eur": 707332.8,
-        "pl": 319857.02,
+        "mv_eur": 733035.3,
+        "pl": 345559.52,
         "qty": null
       },
       {
         "isin": "BE0974293251",
         "name": "ANHEUSER-BUSCH INBEV",
-        "mv_eur": 496133.1,
-        "pl": 113230.04,
+        "mv_eur": 491038.2,
+        "pl": 108135.14,
         "qty": null
       },
       {
         "isin": "CA5592224011",
         "name": "MAGNA INTL INC.",
-        "mv_eur": 573233.74,
-        "pl": 164703.5,
+        "mv_eur": 583945.75,
+        "pl": 173506.86,
         "qty": null
       },
       {
         "isin": "CA76131D1033",
         "name": "RESTAURANT BRANDS INTL",
-        "mv_eur": 105150.37,
-        "pl": 29810.56,
+        "mv_eur": 105962.31,
+        "pl": 30270.51,
         "qty": null
       },
       {
         "isin": "CA82509L1076",
         "name": "SHOPIFY A SUB.VTG",
-        "mv_eur": 756913.76,
-        "pl": 541839.99,
+        "mv_eur": 734664.47,
+        "pl": 518585.87,
         "qty": null
       },
       {
         "isin": "CH0011075394",
         "name": "ZURICH INSUR.GR.NA.SF0,10",
-        "mv_eur": 754986.77,
-        "pl": 253007.88,
+        "mv_eur": 756411.11,
+        "pl": 255335.9,
         "qty": null
       },
       {
         "isin": "CH0012005267",
         "name": "NOVARTIS NAM.     SF 0,49",
-        "mv_eur": 1995970.6,
-        "pl": 725840.2,
+        "mv_eur": 1949583.92,
+        "pl": 681740.05,
         "qty": null
       },
       {
         "isin": "CH0012221716",
         "name": "ABB LTD. NA     SF 0,12",
-        "mv_eur": 491702.72,
-        "pl": 296405.25,
+        "mv_eur": 504704.38,
+        "pl": 309758.49,
         "qty": null
       },
       {
         "isin": "CH0012549785",
         "name": "SONOVA HLDG AG NA.SF 0,05",
-        "mv_eur": 382033.45,
-        "pl": 67360.13,
+        "mv_eur": 383470.19,
+        "pl": 69363.36,
         "qty": null
       },
       {
         "isin": "CH0014852781",
         "name": "SWISS LIFE HLDG NA SF0,10",
-        "mv_eur": 316793.97,
-        "pl": 144224.17,
+        "mv_eur": 316158.64,
+        "pl": 143899.5,
         "qty": null
       },
       {
         "isin": "CH0024638196",
         "name": "SCHINDLER HLDG PS  SF-,10",
-        "mv_eur": 81538.97,
-        "pl": 24621.03,
+        "mv_eur": 81119.42,
+        "pl": 24303.94,
         "qty": null
       },
       {
         "isin": "CH0025238863",
         "name": "KUEHNE + NAGEL INTL  SF 1",
-        "mv_eur": 303185.92,
-        "pl": -60896.76,
+        "mv_eur": 304418.74,
+        "pl": -59008.51,
         "qty": null
       },
       {
         "isin": "CH0030170408",
         "name": "GEBERIT AG NA DISP. SF-10",
-        "mv_eur": 687779.65,
-        "pl": -16368.77,
+        "mv_eur": 673075.34,
+        "pl": -29805.46,
         "qty": null
       },
       {
         "isin": "CH0126881561",
         "name": "SWISS RE AG NAM.  DL -,12",
-        "mv_eur": 61200.95,
-        "pl": 28635.85,
+        "mv_eur": 61882.88,
+        "pl": 29376.4,
         "qty": null
       },
       {
         "isin": "CH0198251305",
         "name": "COCA-COLA HBC  NA.SF 6,70",
-        "mv_eur": 332048.95,
-        "pl": 171664.37,
+        "mv_eur": 330022.38,
+        "pl": 169647.41,
         "qty": null
       },
       {
         "isin": "CH0210483332",
         "name": "CIE FIN.RICHEMONT   SF 1",
-        "mv_eur": 947985.46,
-        "pl": 177713.26,
+        "mv_eur": 950071.57,
+        "pl": 181186.03,
         "qty": null
       },
       {
         "isin": "CH0244767585",
         "name": "UBS GROUP AG      SF -,10",
-        "mv_eur": 100236.86,
-        "pl": 23460.79,
+        "mv_eur": 100660.42,
+        "pl": 24022.56,
         "qty": null
       },
       {
         "isin": "CH0418792922",
         "name": "SIKA AG  NAM.     SF 0,01",
-        "mv_eur": 323306.48,
-        "pl": 1294.82,
+        "mv_eur": 326343.95,
+        "pl": 4911.99,
         "qty": null
       },
       {
         "isin": "CH0432492467",
         "name": "ALCON AG  NAM. SF -,04",
-        "mv_eur": 387915.07,
-        "pl": -31914.96,
+        "mv_eur": 380232.39,
+        "pl": -38841.85,
         "qty": null
       },
       {
         "isin": "CH0466642201",
         "name": "HELVETIA BA.HL.NA SF 0,02",
-        "mv_eur": 547641.93,
-        "pl": 254729.06,
+        "mv_eur": 550109.65,
+        "pl": 257724.09,
         "qty": null
       },
       {
         "isin": "CH1169151003",
         "name": "GEORG FISCHER NA  SF 0,05",
-        "mv_eur": 131365.18,
-        "pl": 28145.13,
+        "mv_eur": 130264.58,
+        "pl": 27230.35,
         "qty": null
       },
       {
         "isin": "CH1243598427",
         "name": "SANDOZ GROUP AG   SF -,05",
-        "mv_eur": 399822.84,
-        "pl": 176480.36,
+        "mv_eur": 405345.35,
+        "pl": 182404.94,
         "qty": null
       },
       {
         "isin": "CH1499059983",
         "name": "ROCHE HOLDING PS SF -,001",
-        "mv_eur": 783112.14,
-        "pl": 259730.81,
+        "mv_eur": 780928.59,
+        "pl": 258489.47,
         "qty": null
       },
       {
         "isin": "DE0005140008",
         "name": "DEUTSCHE BANK AG NA O.N.",
-        "mv_eur": 373704.38,
-        "pl": 271469.64,
+        "mv_eur": 374811.47,
+        "pl": 272576.73,
         "qty": null
       },
       {
         "isin": "DE0005190003",
         "name": "BAY.MOTOREN WERKE AG ST",
-        "mv_eur": 594401.78,
-        "pl": -293045.37,
+        "mv_eur": 592983.16,
+        "pl": -294463.99,
         "qty": null
       },
       {
         "isin": "DE0005439004",
         "name": "CONTINENTAL AG O.N.",
-        "mv_eur": 313766.6,
-        "pl": 46231.24,
+        "mv_eur": 312701.48,
+        "pl": 45166.12,
         "qty": null
       },
       {
         "isin": "DE0005552004",
         "name": "DHL AG",
-        "mv_eur": 639975.0,
-        "pl": 172544.15,
+        "mv_eur": 648879.0,
+        "pl": 181448.15,
         "qty": null
       },
       {
         "isin": "DE0005557508",
         "name": "DT.TELEKOM AG NA",
-        "mv_eur": 1139052.76,
-        "pl": 292056.89,
+        "mv_eur": 1128629.51,
+        "pl": 281633.64,
         "qty": null
       },
       {
         "isin": "DE0005785802",
         "name": "FRESEN.MED.CARE AG INH ON",
-        "mv_eur": 151204.77,
-        "pl": 5139.06,
+        "mv_eur": 148004.46,
+        "pl": 1938.75,
         "qty": null
       },
       {
         "isin": "DE0006048432",
         "name": "HENKEL AG+CO.KGAA VZO",
-        "mv_eur": 155546.48,
-        "pl": 8218.55,
+        "mv_eur": 155160.16,
+        "pl": 7832.23,
         "qty": null
       },
       {
         "isin": "DE0006231004",
         "name": "INFINEON TECH.AG NA O.N.",
-        "mv_eur": 2532118.27,
-        "pl": 795320.68,
+        "mv_eur": 2586265.66,
+        "pl": 849468.07,
         "qty": null
       },
       {
         "isin": "DE0006599905",
         "name": "MERCK KGAA O.N.",
-        "mv_eur": 164468.25,
-        "pl": 30127.04,
+        "mv_eur": 163868.2,
+        "pl": 29526.99,
         "qty": null
       },
       {
         "isin": "DE0006766504",
         "name": "AURUBIS AG",
-        "mv_eur": 113718.8,
-        "pl": 21203.46,
+        "mv_eur": 114608.0,
+        "pl": 22092.66,
         "qty": null
       },
       {
         "isin": "DE0007030009",
         "name": "RHEINMETALL AG",
-        "mv_eur": 154264.5,
-        "pl": 121761.39,
+        "mv_eur": 151008.0,
+        "pl": 118504.89,
         "qty": null
       },
       {
         "isin": "DE0007100000",
         "name": "MERCEDES-BENZ GRP NA O.N.",
-        "mv_eur": 61541.0,
-        "pl": -30446.96,
+        "mv_eur": 60758.9,
+        "pl": -31229.06,
         "qty": null
       },
       {
         "isin": "DE0007164600",
         "name": "SAP SE O.N.",
-        "mv_eur": 1213359.28,
-        "pl": 379334.85,
+        "mv_eur": 1193016.72,
+        "pl": 358992.29,
         "qty": null
       },
       {
         "isin": "DE0007165631",
         "name": "SARTORIUS AG VZO O.N.",
-        "mv_eur": 206208.0,
-        "pl": 43011.77,
+        "mv_eur": 207138.8,
+        "pl": 43942.57,
         "qty": null
       },
       {
         "isin": "DE0007236101",
         "name": "SIEMENS AG  NA O.N.",
-        "mv_eur": 2727322.2,
-        "pl": 1348556.87,
+        "mv_eur": 2730561.3,
+        "pl": 1351795.97,
         "qty": null
       },
       {
         "isin": "DE0007500001",
         "name": "THYSSENKRUPP AG O.N.",
-        "mv_eur": 576154.55,
-        "pl": 417131.44,
+        "mv_eur": 576675.25,
+        "pl": 417652.14,
         "qty": null
       },
       {
         "isin": "DE0008232125",
         "name": "LUFTHANSA AG VNA O.N.",
-        "mv_eur": 140329.43,
-        "pl": -46486.25,
+        "mv_eur": 140489.66,
+        "pl": -46326.02,
         "qty": null
       },
       {
         "isin": "DE0008404005",
         "name": "ALLIANZ SE NA O.N.",
-        "mv_eur": 1244229.0,
-        "pl": 603627.84,
+        "mv_eur": 1253358.0,
+        "pl": 612756.84,
         "qty": null
       },
       {
         "isin": "DE0008430026",
         "name": "MUENCH.RUECKVERS. NA O.N.",
-        "mv_eur": 206060.8,
-        "pl": 147478.57,
+        "mv_eur": 205356.8,
+        "pl": 146774.57,
         "qty": null
       },
       {
         "isin": "DE000A12DM80",
         "name": "SCOUT24 SE NA O.N.",
-        "mv_eur": 39846.6,
-        "pl": 15363.63,
+        "mv_eur": 38928.15,
+        "pl": 14445.18,
         "qty": null
       },
       {
         "isin": "DE000A1EWWW0",
         "name": "ADIDAS AG NA O.N.",
-        "mv_eur": 371169.75,
-        "pl": -74230.31,
+        "mv_eur": 363804.0,
+        "pl": -81596.06,
         "qty": null
       },
       {
         "isin": "DE000A1ML7J1",
         "name": "VONOVIA SE NA O.N.",
-        "mv_eur": 317996.25,
-        "pl": -225108.21,
+        "mv_eur": 313885.0,
+        "pl": -229219.46,
         "qty": null
       },
       {
         "isin": "DE000BASF111",
         "name": "BASF SE NA O.N.",
-        "mv_eur": 250678.4,
-        "pl": 8753.65,
+        "mv_eur": 253059.2,
+        "pl": 11134.45,
         "qty": null
       },
       {
         "isin": "DE000BAY0017",
         "name": "BAYER AG NA O.N.",
-        "mv_eur": 361139.52,
-        "pl": 40112.96,
+        "mv_eur": 359226.56,
+        "pl": 38200.0,
         "qty": null
       },
       {
         "isin": "DE000DTR0CK8",
         "name": "DAIMLER TRUCK HLDG NA ON",
-        "mv_eur": 33970.0,
-        "pl": 14760.81,
+        "mv_eur": 33195.8,
+        "pl": 13986.61,
         "qty": null
       },
       {
         "isin": "DE000ENAG999",
         "name": "E.ON SE NA O.N.",
-        "mv_eur": 508570.56,
-        "pl": 132393.13,
+        "mv_eur": 510321.47,
+        "pl": 134144.04,
         "qty": null
       },
       {
         "isin": "DE000ENER6Y0",
         "name": "SIEMENS ENERGY AG NA O.N.",
-        "mv_eur": 1354719.06,
-        "pl": 1081430.99,
+        "mv_eur": 1379726.46,
+        "pl": 1106438.39,
         "qty": null
       },
       {
         "isin": "DE000FRE5EN2",
         "name": "FRESENIUS SE+CO.KGAA O.N.",
-        "mv_eur": 922984.2,
-        "pl": 137732.56,
+        "mv_eur": 906645.12,
+        "pl": 121393.48,
         "qty": null
       },
       {
         "isin": "DE000KBX1006",
         "name": "KNORR-BREMSE AG  INH O.N.",
-        "mv_eur": 263115.6,
-        "pl": -300.29,
+        "mv_eur": 261615.2,
+        "pl": -1800.69,
         "qty": null
       },
       {
         "isin": "DE000SHL1006",
         "name": "SIEMENS HEALTH.AG NA O.N.",
-        "mv_eur": 91238.88,
-        "pl": 15354.87,
+        "mv_eur": 90044.16,
+        "pl": 14160.15,
         "qty": null
       },
       {
         "isin": "DE000TKCC1S8",
         "name": "TK ACCELIS GROUP INH.",
-        "mv_eur": 58463.38,
-        "pl": 42026.5,
+        "mv_eur": 61118.44,
+        "pl": 44681.56,
         "qty": null
       },
       {
         "isin": "DE000TKMS001",
         "name": "TKMS AG + CO. KGAA O.N.",
-        "mv_eur": 203554.6,
-        "pl": 114624.89,
+        "mv_eur": 206678.2,
+        "pl": 117748.49,
         "qty": null
       },
       {
         "isin": "DE000ZAL1111",
         "name": "ZALANDO SE",
-        "mv_eur": 155891.58,
-        "pl": 31520.54,
+        "mv_eur": 152965.02,
+        "pl": 28593.98,
         "qty": null
       },
       {
         "isin": "DK0010244508",
         "name": "A.P.MOELL.-M.NAM B DK1000",
-        "mv_eur": 452398.47,
-        "pl": 168761.78,
+        "mv_eur": 472298.97,
+        "pl": 188664.18,
         "qty": null
       },
       {
         "isin": "DK0060542181",
         "name": "ISS AS              DK 1",
-        "mv_eur": 74537.39,
-        "pl": 21134.47,
+        "mv_eur": 74833.46,
+        "pl": 21430.9,
         "qty": null
       },
       {
         "isin": "DK0062498333",
         "name": "NOVO-NORDISK AS B  DK 0,1",
-        "mv_eur": 175640.17,
-        "pl": -96400.25,
+        "mv_eur": 175419.91,
+        "pl": -96618.69,
         "qty": null
       },
       {
         "isin": "ES0109067019",
         "name": "AMADEUS IT GRP SA EO 0,01",
-        "mv_eur": 56421.24,
-        "pl": 6203.62,
+        "mv_eur": 56744.88,
+        "pl": 6527.26,
         "qty": null
       },
       {
         "isin": "ES0113900J37",
         "name": "BCO SANTANDER N.EO0,5",
-        "mv_eur": 461405.35,
-        "pl": 268404.92,
+        "mv_eur": 459119.9,
+        "pl": 266119.47,
         "qty": null
       },
       {
         "isin": "ES0148396007",
         "name": "INDITEX INH.      EO 0,03",
-        "mv_eur": 788238.88,
-        "pl": 139377.52,
+        "mv_eur": 777485.28,
+        "pl": 128623.92,
         "qty": null
       },
       {
         "isin": "FI0009000681",
         "name": "NOKIA OYJ EO-,06",
-        "mv_eur": 235974.61,
-        "pl": 72184.23,
+        "mv_eur": 249258.4,
+        "pl": 85468.02,
         "qty": null
       },
       {
         "isin": "FI0009005961",
         "name": "STORA ENSO OYJ R EO 1,70",
-        "mv_eur": 82373.97,
-        "pl": -38604.45,
+        "mv_eur": 81740.73,
+        "pl": -39237.69,
         "qty": null
       },
       {
         "isin": "FR0000045072",
         "name": "CREDIT AGRICOLE INH. EO 3",
-        "mv_eur": 261978.64,
-        "pl": -19266.94,
+        "mv_eur": 261475.48,
+        "pl": -19770.1,
         "qty": null
       },
       {
         "isin": "FR0000052292",
         "name": "HERMES INTERNATIONAL O.N.",
-        "mv_eur": 50056.5,
-        "pl": 24451.78,
+        "mv_eur": 49491.0,
+        "pl": 23886.28,
         "qty": null
       },
       {
         "isin": "FR0000120073",
         "name": "AIR LIQUIDE INH. EO 5,50",
-        "mv_eur": 167197.16,
-        "pl": 95949.11,
+        "mv_eur": 167475.88,
+        "pl": 96227.83,
         "qty": null
       },
       {
         "isin": "FR0000120271",
         "name": "TOTALENERGIES SE  EO 2,50",
-        "mv_eur": 224838.72,
-        "pl": 104182.14,
+        "mv_eur": 226498.68,
+        "pl": 105842.1,
         "qty": null
       },
       {
         "isin": "FR0000120321",
         "name": "L OREAL    INH.    EO 0,2",
-        "mv_eur": 164206.0,
-        "pl": 81092.59,
+        "mv_eur": 165057.0,
+        "pl": 81943.59,
         "qty": null
       },
       {
         "isin": "FR0000120404",
         "name": "ACCOR SA INH.        EO 3",
-        "mv_eur": 42116.85,
-        "pl": 13593.38,
+        "mv_eur": 42376.35,
+        "pl": 13852.88,
         "qty": null
       },
       {
         "isin": "FR0000120578",
         "name": "SANOFI SA INHABER    EO 2",
-        "mv_eur": 176844.15,
-        "pl": 4429.82,
+        "mv_eur": 177387.45,
+        "pl": 4973.12,
         "qty": null
       },
       {
         "isin": "FR0000120644",
         "name": "DANONE S.A. EO -,25",
-        "mv_eur": 57224.96,
-        "pl": 3634.7,
+        "mv_eur": 56293.12,
+        "pl": 2702.86,
         "qty": null
       },
       {
         "isin": "FR0000121014",
         "name": "LVMH               EO 0,3",
-        "mv_eur": 26462.7,
-        "pl": 12754.01,
+        "mv_eur": 26119.5,
+        "pl": 12410.81,
         "qty": null
       },
       {
         "isin": "FR0000121220",
         "name": "SODEXO S.A. INH.     EO 4",
-        "mv_eur": 40660.3,
-        "pl": -5335.47,
+        "mv_eur": 40890.95,
+        "pl": -5104.82,
         "qty": null
       },
       {
         "isin": "FR0000121329",
         "name": "THALES S.A.          EO 3",
-        "mv_eur": 318853.6,
-        "pl": 165639.34,
+        "mv_eur": 317120.7,
+        "pl": 163906.44,
         "qty": null
       },
       {
         "isin": "FR0000121667",
         "name": "ESSILORLUXO. INH. EO -,18",
-        "mv_eur": 28734.6,
-        "pl": 1314.37,
+        "mv_eur": 27888.0,
+        "pl": 467.77,
         "qty": null
       },
       {
         "isin": "FR0000121972",
         "name": "SCHNEIDER ELEC. INH. EO 4",
-        "mv_eur": 351439.2,
-        "pl": 104772.84,
+        "mv_eur": 359658.6,
+        "pl": 112992.24,
         "qty": null
       },
       {
         "isin": "FR0000125007",
         "name": "ST GOBAIN            EO 4",
-        "mv_eur": 284817.34,
-        "pl": -52687.09,
+        "mv_eur": 280232.14,
+        "pl": -57272.29,
         "qty": null
       },
       {
         "isin": "FR0000125338",
         "name": "CAPGEMINI SE INH. EO 8",
-        "mv_eur": 46265.0,
-        "pl": -3960.2,
+        "mv_eur": 45410.0,
+        "pl": -4815.2,
         "qty": null
       },
       {
         "isin": "FR0000125486",
         "name": "VINCI S.A. INH.   EO 2,50",
-        "mv_eur": 92204.6,
-        "pl": 33700.07,
+        "mv_eur": 91924.95,
+        "pl": 33420.42,
         "qty": null
       },
       {
         "isin": "FR0000130577",
         "name": "PUBLICIS GRP INH. EO 0,40",
-        "mv_eur": 315648.75,
-        "pl": 15036.51,
+        "mv_eur": 311651.25,
+        "pl": 11039.01,
         "qty": null
       },
       {
         "isin": "FR0000131104",
         "name": "BNP PARIBAS INH.     EO 2",
-        "mv_eur": 253699.2,
-        "pl": 18900.06,
+        "mv_eur": 252098.4,
+        "pl": 17299.26,
         "qty": null
       },
       {
         "isin": "FR0004125920",
         "name": "AMUNDI S.A.      EO 2,50",
-        "mv_eur": 634482.3,
-        "pl": 180554.32,
+        "mv_eur": 644279.95,
+        "pl": 190351.97,
         "qty": null
       },
       {
         "isin": "FR0010208488",
         "name": "ENGIE S.A. INH.      EO 1",
-        "mv_eur": 282375.72,
-        "pl": 132788.55,
+        "mv_eur": 285084.36,
+        "pl": 135497.19,
         "qty": null
       },
       {
         "isin": "FR0013326246",
         "name": "URW (STAPLED SHS)  EO-,05",
-        "mv_eur": 753639.84,
-        "pl": 106629.34,
+        "mv_eur": 749110.56,
+        "pl": 102100.06,
         "qty": null
       },
       {
         "isin": "FR001400AJ45",
         "name": "MICHELIN  NOM.    EO -,50",
-        "mv_eur": 297178.32,
-        "pl": -11911.33,
+        "mv_eur": 296797.2,
+        "pl": -12292.45,
         "qty": null
       },
       {
         "isin": "GB0002374006",
         "name": "DIAGEO PLC LS-,28935185",
-        "mv_eur": 166771.12,
-        "pl": -123248.64,
+        "mv_eur": 165082.33,
+        "pl": -124920.06,
         "qty": null
       },
       {
         "isin": "GB0002875804",
         "name": "BRIT.AMER.TOBACCO  LS-,25",
-        "mv_eur": 788455.09,
-        "pl": 271922.01,
+        "mv_eur": 790465.03,
+        "pl": 273962.89,
         "qty": null
       },
       {
         "isin": "GB0004544929",
         "name": "IMPERIAL BRANDS PLC LS-10",
-        "mv_eur": 232581.31,
-        "pl": 122507.69,
+        "mv_eur": 236826.13,
+        "pl": 126759.1,
         "qty": null
       },
       {
         "isin": "GB0007188757",
         "name": "RIO TINTO PLC      LS-,10",
-        "mv_eur": 241727.46,
-        "pl": -10129.78,
+        "mv_eur": 245630.4,
+        "pl": -6211.75,
         "qty": null
       },
       {
         "isin": "GB0007980591",
         "name": "BP PLC             DL-,25",
-        "mv_eur": 186549.5,
-        "pl": 13276.2,
+        "mv_eur": 190190.64,
+        "pl": 16927.71,
         "qty": null
       },
       {
         "isin": "GB0009895292",
         "name": "ASTRAZENECA PLC    DL-,25",
-        "mv_eur": 482613.24,
-        "pl": 164397.1,
+        "mv_eur": 478782.82,
+        "pl": 160585.74,
         "qty": null
       },
       {
         "isin": "GB00B2B0DG97",
         "name": "RELX PLC      LS -,144397",
-        "mv_eur": 382398.32,
-        "pl": -41548.39,
+        "mv_eur": 378428.32,
+        "pl": -45493.0,
         "qty": null
       },
       {
         "isin": "GB00BD6K4575",
         "name": "COMPASS GROUP    LS-,1105",
-        "mv_eur": 226043.29,
-        "pl": 77292.2,
+        "mv_eur": 222748.52,
+        "pl": 73156.45,
         "qty": null
       },
       {
         "isin": "GB00BMWC6P49",
         "name": "MONDI PLC         EO -,22",
-        "mv_eur": 105631.31,
-        "pl": -152714.21,
+        "mv_eur": 103457.5,
+        "pl": -154872.54,
         "qty": null
       },
       {
         "isin": "GB00BN7SWP63",
         "name": "GSK PLC  LS-,3125",
-        "mv_eur": 255509.43,
-        "pl": 55423.99,
+        "mv_eur": 255954.48,
+        "pl": 55881.03,
         "qty": null
       },
       {
         "isin": "GB00BP6MXD84",
         "name": "SHELL PLC           EO-07",
-        "mv_eur": 702019.76,
-        "pl": 218059.08,
+        "mv_eur": 709963.52,
+        "pl": 226002.84,
         "qty": null
       },
       {
         "isin": "GB00BSZBP530",
         "name": "RECKITT BENCK.LS-,1041666",
-        "mv_eur": 283303.98,
-        "pl": 36854.35,
+        "mv_eur": 281224.25,
+        "pl": 34789.38,
         "qty": null
       },
       {
         "isin": "GB00BVZK7T90",
         "name": "UNILEVER PLC     LS -,035",
-        "mv_eur": 1366112.48,
-        "pl": 118282.27,
+        "mv_eur": 1350321.88,
+        "pl": 102491.67,
         "qty": null
       },
       {
         "isin": "IE0001827041",
         "name": "CRH PLC            EO-,32",
-        "mv_eur": 892267.83,
-        "pl": 190572.57,
+        "mv_eur": 882404.41,
+        "pl": 176742.03,
         "qty": null
       },
       {
         "isin": "IE00028FXN24",
         "name": "SMURFIT WESTROCK   DL-,01",
-        "mv_eur": 301836.69,
-        "pl": -20523.8,
+        "mv_eur": 301105.9,
+        "pl": -23077.09,
         "qty": null
       },
       {
         "isin": "IE000IVNQZ81",
         "name": "TE CONNECTIVITY   DL-,01",
-        "mv_eur": 120065.32,
-        "pl": 57436.73,
+        "mv_eur": 119036.79,
+        "pl": 56054.12,
         "qty": null
       },
       {
         "isin": "IE000S9YS762",
         "name": "LINDE PLC        EO -,001",
-        "mv_eur": 678515.0,
-        "pl": 291870.04,
+        "mv_eur": 680193.8,
+        "pl": 293548.84,
         "qty": null
       },
       {
         "isin": "IE00B4BNMY34",
         "name": "ACCENTURE A   DL-,0000225",
-        "mv_eur": 321657.48,
-        "pl": 12069.99,
+        "mv_eur": 318807.92,
+        "pl": 7470.14,
         "qty": null
       },
       {
         "isin": "IE00B4Q5ZN47",
         "name": "JAZZ PHARMACEUT. DL-,0001",
-        "mv_eur": 195163.17,
-        "pl": 93884.34,
+        "mv_eur": 197677.28,
+        "pl": 95825.86,
         "qty": null
       },
       {
         "isin": "IE00B8KQN827",
         "name": "EATON CORP.PLC    DL -,01",
-        "mv_eur": 246387.71,
-        "pl": 174651.04,
+        "mv_eur": 251232.23,
+        "pl": 179089.99,
         "qty": null
       },
       {
         "isin": "IE00BKVD2N49",
         "name": "SEAGATE TEC.HLD.DL-,00001",
-        "mv_eur": 1896170.94,
-        "pl": 1430340.93,
+        "mv_eur": 2108670.07,
+        "pl": 1640206.44,
         "qty": null
       },
       {
         "isin": "IE00BTN1Y115",
         "name": "MEDTRONIC PLC    DL-,0001",
-        "mv_eur": 353312.23,
-        "pl": 13391.91,
+        "mv_eur": 352814.62,
+        "pl": 10972.52,
         "qty": null
       },
       {
         "isin": "IE00BY7QL619",
         "name": "JOHNSON CONTR.INTL.DL-,01",
-        "mv_eur": 1255560.35,
-        "pl": 455425.07,
+        "mv_eur": 1286685.77,
+        "pl": 482026.84,
         "qty": null
       },
       {
         "isin": "IL0006290147",
         "name": "TEVA PHARMACEUT.   IS 0,1",
-        "mv_eur": 325449.21,
-        "pl": 228968.2,
+        "mv_eur": 328764.18,
+        "pl": 231737.7,
         "qty": null
       },
       {
         "isin": "IT0000062072",
         "name": "GENERALI S.P.A.",
-        "mv_eur": 803462.58,
-        "pl": 368079.31,
+        "mv_eur": 805098.96,
+        "pl": 369715.69,
         "qty": null
       },
       {
         "isin": "IT0003128367",
         "name": "ENEL S.P.A.          EO 1",
-        "mv_eur": 489438.47,
-        "pl": 126099.28,
+        "mv_eur": 489945.24,
+        "pl": 126606.05,
         "qty": null
       },
       {
         "isin": "IT0003132476",
         "name": "ENI S.P.A.",
-        "mv_eur": 359782.59,
-        "pl": 71300.7,
+        "mv_eur": 362574.45,
+        "pl": 74092.56,
         "qty": null
       },
       {
         "isin": "IT0003153415",
         "name": "SNAM S.P.A.",
-        "mv_eur": 110370.19,
-        "pl": 41119.89,
+        "mv_eur": 109654.43,
+        "pl": 40404.13,
         "qty": null
       },
       {
         "isin": "IT0005239360",
         "name": "UNICREDIT",
-        "mv_eur": 5248243.0,
-        "pl": 4384054.59,
+        "mv_eur": 5196442.16,
+        "pl": 4332253.75,
         "qty": null
       },
       {
         "isin": "JE00B8KF9B49",
         "name": "WPP PLC            LS-,10",
-        "mv_eur": 28926.27,
-        "pl": -28470.24,
+        "mv_eur": 27919.87,
+        "pl": -29473.2,
         "qty": null
       },
       {
         "isin": "JE00BV7DQ550",
         "name": "AMCOR PLC      DL -,01",
-        "mv_eur": 322432.94,
-        "pl": 20999.37,
+        "mv_eur": 323971.17,
+        "pl": 20833.41,
         "qty": null
       },
       {
         "isin": "JP3143600009",
         "name": "ITOCHU CORP.",
-        "mv_eur": 805674.85,
-        "pl": 308526.93,
+        "mv_eur": 814831.37,
+        "pl": 315498.68,
         "qty": null
       },
       {
         "isin": "JP3164720009",
         "name": "RENESAS ELECTRONICS CORP.",
-        "mv_eur": 245411.21,
-        "pl": -82903.39,
+        "mv_eur": 254451.68,
+        "pl": -75305.74,
         "qty": null
       },
       {
         "isin": "JP3242800005",
         "name": "CANON INC.",
-        "mv_eur": 404116.98,
-        "pl": 29276.29,
+        "mv_eur": 406380.67,
+        "pl": 29892.7,
         "qty": null
       },
       {
         "isin": "JP3435000009",
         "name": "SONY GROUP CORP.",
-        "mv_eur": 253065.45,
-        "pl": 166037.34,
+        "mv_eur": 256999.85,
+        "pl": 169589.29,
         "qty": null
       },
       {
         "isin": "JP3435350008",
         "name": "SONY FINANCIAL GROUP INC.",
-        "mv_eur": 8412.58,
-        "pl": 4837.83,
+        "mv_eur": 8593.54,
+        "pl": 5003.08,
         "qty": null
       },
       {
         "isin": "JP3463000004",
         "name": "TAKEDA PHARM.CO.LTD.",
-        "mv_eur": 1043474.5,
-        "pl": 497797.6,
+        "mv_eur": 1025788.35,
+        "pl": 477713.41,
         "qty": null
       },
       {
         "isin": "JP3538800008",
         "name": "TDK CORP.",
-        "mv_eur": 283791.16,
-        "pl": 25277.15,
+        "mv_eur": 304382.84,
+        "pl": 44732.76,
         "qty": null
       },
       {
         "isin": "JP3633400001",
         "name": "TOYOTA MOTOR CORP.",
-        "mv_eur": 107400.17,
-        "pl": 64290.17,
+        "mv_eur": 108669.08,
+        "pl": 65369.63,
         "qty": null
       },
       {
         "isin": "JP3726800000",
         "name": "JAPAN TOBACCO",
-        "mv_eur": 313481.93,
-        "pl": 29350.26,
+        "mv_eur": 328655.79,
+        "pl": 43275.48,
         "qty": null
       },
       {
         "isin": "JP3756600007",
         "name": "NINTENDO CO. LTD",
-        "mv_eur": 361347.27,
-        "pl": -19004.3,
+        "mv_eur": 361006.88,
+        "pl": -21016.19,
         "qty": null
       },
       {
         "isin": "JP3814000000",
         "name": "FUJIFILM HOLDINGS CORP.",
-        "mv_eur": 197884.75,
-        "pl": 75221.84,
+        "mv_eur": 197356.16,
+        "pl": 74154.19,
         "qty": null
       },
       {
         "isin": "JP3830800003",
         "name": "BRIDGESTONE CORP.",
-        "mv_eur": 84551.15,
-        "pl": 49493.71,
+        "mv_eur": 84706.39,
+        "pl": 49494.89,
         "qty": null
       },
       {
         "isin": "JP3854600008",
         "name": "HONDA MOTOR",
-        "mv_eur": 34491.14,
-        "pl": 12401.06,
+        "mv_eur": 35442.46,
+        "pl": 13255.3,
         "qty": null
       },
       {
         "isin": "JP3866800000",
         "name": "PANASONIC HOLDINGS CORP.",
-        "mv_eur": 206053.47,
-        "pl": -115563.65,
+        "mv_eur": 214785.63,
+        "pl": -108244.88,
         "qty": null
       },
       {
         "isin": "JP3893600001",
         "name": "MITSUI + CO.",
-        "mv_eur": 690216.87,
-        "pl": 239850.75,
+        "mv_eur": 703305.78,
+        "pl": 250960.47,
         "qty": null
       },
       {
         "isin": "JP3900000005",
         "name": "MITSUBISHI HEAVY",
-        "mv_eur": 208620.94,
-        "pl": 173948.17,
+        "mv_eur": 215801.73,
+        "pl": 180976.59,
         "qty": null
       },
       {
         "isin": "JP3973400009",
         "name": "RICOH CO. LTD",
-        "mv_eur": 381997.43,
-        "pl": 25505.19,
+        "mv_eur": 381144.4,
+        "pl": 23085.52,
         "qty": null
       },
       {
         "isin": "KYG040111059",
         "name": "ANTA SPORTS PROD.  HD-,10",
-        "mv_eur": 32348.44,
-        "pl": 7348.58,
+        "mv_eur": 33097.39,
+        "pl": 7961.04,
         "qty": null
       },
       {
         "isin": "KYG217651051",
         "name": "CK HUTCHISON HLDGS",
-        "mv_eur": 372175.43,
-        "pl": -16916.1,
+        "mv_eur": 381784.7,
+        "pl": -9431.04,
         "qty": null
       },
       {
         "isin": "KYG9830T1067",
         "name": "XIAOMI CORP. CL.B",
-        "mv_eur": 366818.86,
-        "pl": 192448.48,
+        "mv_eur": 354493.16,
+        "pl": 179170.82,
         "qty": null
       },
       {
         "isin": "NL0000009165",
         "name": "HEINEKEN          EO 1,60",
-        "mv_eur": 513153.0,
-        "pl": 64270.4,
+        "mv_eur": 510861.6,
+        "pl": 61979.0,
         "qty": null
       },
       {
         "isin": "NL0000226223",
         "name": "STMICROELECTRONICS",
-        "mv_eur": 314623.35,
-        "pl": 14522.51,
+        "mv_eur": 325463.67,
+        "pl": 25362.83,
         "qty": null
       },
       {
         "isin": "NL0000235190",
         "name": "AIRBUS SE",
-        "mv_eur": 130585.26,
-        "pl": 75741.36,
+        "mv_eur": 129077.84,
+        "pl": 74233.94,
         "qty": null
       },
       {
         "isin": "NL0000379121",
         "name": "RANDSTAD NV       EO -,10",
-        "mv_eur": 146144.86,
-        "pl": -31506.0,
+        "mv_eur": 143009.0,
+        "pl": -34641.86,
         "qty": null
       },
       {
         "isin": "NL0010545661",
         "name": "CNH INDUSTRIAL    EO -,01",
-        "mv_eur": 101024.96,
-        "pl": 11916.84,
+        "mv_eur": 101924.38,
+        "pl": 12312.48,
         "qty": null
       },
       {
         "isin": "NL0011821202",
         "name": "ING GROEP NV      EO -,01",
-        "mv_eur": 377690.49,
-        "pl": 139023.09,
+        "mv_eur": 379209.26,
+        "pl": 140541.86,
         "qty": null
       },
       {
         "isin": "NL0012650360",
         "name": "RHI MAGNESITA N.V.",
-        "mv_eur": 394143.4,
-        "pl": 17894.64,
+        "mv_eur": 354092.0,
+        "pl": -22134.22,
         "qty": null
       },
       {
         "isin": "NL00150001Q9",
         "name": "STELLANTIS NV     EO -,01",
-        "mv_eur": 33000.44,
-        "pl": -76741.47,
+        "mv_eur": 31580.87,
+        "pl": -78161.04,
         "qty": null
       },
       {
         "isin": "NL0015002MS2",
         "name": "MAGNUM I.C.CO. EO 1",
-        "mv_eur": 91492.1,
-        "pl": 19784.33,
+        "mv_eur": 91350.0,
+        "pl": 19642.23,
         "qty": null
       },
       {
         "isin": "NO0005052605",
         "name": "NORSK HYDRO ASA  NK 1,098",
-        "mv_eur": 409636.31,
-        "pl": 32852.09,
+        "mv_eur": 413548.63,
+        "pl": 35548.92,
         "qty": null
       },
       {
         "isin": "SE0000106270",
         "name": "HENNES + MAURITZ B SK-125",
-        "mv_eur": 340553.47,
-        "pl": 64337.74,
+        "mv_eur": 331117.06,
+        "pl": 54336.8,
         "qty": null
       },
       {
         "isin": "SE0000108227",
         "name": "SKF AB B         SK 0,625",
-        "mv_eur": 330918.11,
-        "pl": 81873.5,
+        "mv_eur": 333607.93,
+        "pl": 84054.32,
         "qty": null
       },
       {
         "isin": "SE0000108656",
         "name": "ERICSSON B (FRIA)",
-        "mv_eur": 745064.65,
-        "pl": 238801.39,
+        "mv_eur": 745889.03,
+        "pl": 238591.05,
         "qty": null
       },
       {
         "isin": "SE0000115446",
         "name": "VOLVO B (FRIA)",
-        "mv_eur": 258779.86,
-        "pl": 98873.44,
+        "mv_eur": 256427.55,
+        "pl": 96194.31,
         "qty": null
       },
       {
         "isin": "SE0000667891",
         "name": "SANDVIK AB",
-        "mv_eur": 354366.28,
-        "pl": 155911.15,
+        "mv_eur": 357953.32,
+        "pl": 159092.59,
         "qty": null
       },
       {
         "isin": "SE0007100581",
         "name": "ASSA-ABLOY AB B    SK-,33",
-        "mv_eur": 321567.49,
-        "pl": 102360.95,
+        "mv_eur": 323039.03,
+        "pl": 103384.47,
         "qty": null
       },
       {
         "isin": "SE0009922164",
         "name": "ESSITY AB B",
-        "mv_eur": 61217.35,
-        "pl": 14535.42,
+        "mv_eur": 60529.02,
+        "pl": 13751.68,
         "qty": null
       },
       {
         "isin": "SE0017486897",
         "name": "ATLAS COPCO B FRIA.  O.N.",
-        "mv_eur": 205149.74,
-        "pl": 67080.99,
+        "mv_eur": 210862.65,
+        "pl": 72511.71,
         "qty": null
       },
       {
         "isin": "SG9999000020",
         "name": "FLEX LTD.",
-        "mv_eur": 580125.16,
-        "pl": 343330.38,
+        "mv_eur": 629395.04,
+        "pl": 391261.51,
         "qty": null
       },
       {
         "isin": "US00206R1023",
         "name": "AT + T INC.          DL 1",
-        "mv_eur": 579937.05,
-        "pl": 134436.57,
+        "mv_eur": 580451.74,
+        "pl": 132432.57,
         "qty": null
       },
       {
         "isin": "US0028241000",
         "name": "ABBOTT LABS",
-        "mv_eur": 57001.13,
-        "pl": 23450.89,
+        "mv_eur": 56347.41,
+        "pl": 22607.49,
         "qty": null
       },
       {
         "isin": "US00287Y1091",
         "name": "ABBVIE INC.        DL-,01",
-        "mv_eur": 1458666.26,
-        "pl": 660581.36,
+        "mv_eur": 1462992.92,
+        "pl": 660395.96,
         "qty": null
       },
       {
         "isin": "US00724F1012",
         "name": "ADOBE INC.",
-        "mv_eur": 119975.88,
-        "pl": -144462.08,
+        "mv_eur": 116358.13,
+        "pl": -149574.86,
         "qty": null
       },
       {
         "isin": "US0079031078",
         "name": "ADVANCED MIC.DEV.  DL-,01",
-        "mv_eur": 1150268.81,
-        "pl": 837177.4,
+        "mv_eur": 1165600.22,
+        "pl": 850738.71,
         "qty": null
       },
       {
         "isin": "US01609W1027",
         "name": "A.G.HLD.ADR8 DL-000003125",
-        "mv_eur": 228719.05,
-        "pl": -90627.86,
+        "mv_eur": 225780.2,
+        "pl": -95372.18,
         "qty": null
       },
       {
         "isin": "US02079K1079",
         "name": "ALPHABET INC.CL.C DL-,001",
-        "mv_eur": 934407.31,
-        "pl": 353100.7,
+        "mv_eur": 1006396.91,
+        "pl": 421803.82,
         "qty": null
       },
       {
         "isin": "US02209S1033",
         "name": "ALTRIA GRP INC.   DL-,333",
-        "mv_eur": 673907.69,
-        "pl": 229187.51,
+        "mv_eur": 673663.21,
+        "pl": 226428.76,
         "qty": null
       },
       {
         "isin": "US0231351067",
         "name": "AMAZON.COM INC.    DL-,01",
-        "mv_eur": 2316686.1,
-        "pl": 1091377.46,
+        "mv_eur": 2372140.12,
+        "pl": 1139904.06,
         "qty": null
       },
       {
         "isin": "US0258161092",
         "name": "AMER. EXPRESS     DL -,20",
-        "mv_eur": 324223.59,
-        "pl": 110029.29,
+        "mv_eur": 325489.84,
+        "pl": 110084.57,
         "qty": null
       },
       {
         "isin": "US0311621009",
         "name": "AMGEN INC.       DL-,0001",
-        "mv_eur": 487102.63,
-        "pl": 203178.26,
+        "mv_eur": 482044.93,
+        "pl": 196515.36,
+        "qty": null
+      },
+      {
+        "isin": "US03703U1079",
+        "name": "ANTHROPIC PBC CL. A O.N.",
+        "mv_eur": 1039937.63,
+        "pl": 209301.49,
         "qty": null
       },
       {
         "isin": "US0378331005",
         "name": "APPLE INC.",
-        "mv_eur": 4882790.73,
-        "pl": 3626039.94,
+        "mv_eur": 4848218.42,
+        "pl": 3584362.45,
         "qty": null
       },
       {
         "isin": "US0394831020",
         "name": "ARCHER DANIELS MIDLAND",
-        "mv_eur": 99378.82,
-        "pl": 51917.58,
+        "mv_eur": 98732.3,
+        "pl": 51002.73,
         "qty": null
       },
       {
         "isin": "US0527691069",
         "name": "AUTODESK INC.",
-        "mv_eur": 111209.87,
-        "pl": 24848.71,
+        "mv_eur": 107256.37,
+        "pl": 20406.96,
         "qty": null
       },
       {
         "isin": "US0584981064",
         "name": "BALL CORP.",
-        "mv_eur": 126812.42,
-        "pl": 31268.69,
+        "mv_eur": 125703.45,
+        "pl": 29619.55,
         "qty": null
       },
       {
         "isin": "US09062X1037",
         "name": "BIOGEN INC. DL -,0005",
-        "mv_eur": 263970.57,
-        "pl": 77133.1,
+        "mv_eur": 262137.13,
+        "pl": 74243.36,
         "qty": null
       },
       {
         "isin": "US09290D1019",
         "name": "BLACKROCK INC.       O.N.",
-        "mv_eur": 218681.66,
-        "pl": 96047.4,
+        "mv_eur": 219322.49,
+        "pl": 95994.9,
         "qty": null
       },
       {
         "isin": "US09857L1089",
         "name": "BOOKING HLDGS     DL-,008",
-        "mv_eur": 164969.15,
-        "pl": 77272.41,
+        "mv_eur": 165361.28,
+        "pl": 77168.74,
         "qty": null
       },
       {
         "isin": "US1101221083",
         "name": "BRISTOL-MYERS SQUIBBDL-10",
-        "mv_eur": 537701.8,
-        "pl": 71744.02,
+        "mv_eur": 549854.38,
+        "pl": 81262.25,
         "qty": null
       },
       {
         "isin": "US17275R1023",
         "name": "CISCO SYSTEMS    DL-,001",
-        "mv_eur": 506245.51,
-        "pl": 124926.68,
+        "mv_eur": 514826.17,
+        "pl": 131351.51,
         "qty": null
       },
       {
         "isin": "US1912161007",
         "name": "COCA-COLA CO.      DL-,25",
-        "mv_eur": 928458.52,
-        "pl": 338914.93,
+        "mv_eur": 919711.64,
+        "pl": 326835.0,
         "qty": null
       },
       {
         "isin": "US2441991054",
         "name": "DEERE CO.            DL 1",
-        "mv_eur": 209916.58,
-        "pl": 113940.29,
+        "mv_eur": 212626.37,
+        "pl": 116107.46,
         "qty": null
       },
       {
         "isin": "US24703L2025",
         "name": "DELL TECHS INC. C  DL-,01",
-        "mv_eur": 895003.83,
-        "pl": 725746.72,
+        "mv_eur": 932549.73,
+        "pl": 762335.71,
         "qty": null
       },
       {
         "isin": "US2546871060",
         "name": "DISNEY (WALT) CO.",
-        "mv_eur": 391158.75,
-        "pl": 70249.83,
+        "mv_eur": 397543.82,
+        "pl": 74820.6,
         "qty": null
       },
       {
         "isin": "US26614N2018",
         "name": "DUPONT DE NEMO. NEW O.N.",
-        "mv_eur": 19696.84,
-        "pl": 4078.83,
+        "mv_eur": 19468.16,
+        "pl": 3761.85,
         "qty": null
       },
       {
         "isin": "US2681501092",
         "name": "DYNATRACE INC.    DL-,001",
-        "mv_eur": 282284.02,
-        "pl": -67686.55,
+        "mv_eur": 277657.92,
+        "pl": -74291.24,
         "qty": null
       },
       {
         "isin": "US2786421030",
         "name": "EBAY INC.         DL-,001",
-        "mv_eur": 205640.16,
-        "pl": 152920.49,
+        "mv_eur": 199613.12,
+        "pl": 146595.39,
         "qty": null
       },
       {
         "isin": "US2788651006",
         "name": "ECOLAB INC.          DL 1",
-        "mv_eur": 90029.45,
-        "pl": 31096.21,
+        "mv_eur": 89971.98,
+        "pl": 30705.56,
         "qty": null
       },
       {
         "isin": "US30303M1027",
         "name": "META PLATF.  A DL-,000006",
-        "mv_eur": 536422.76,
-        "pl": 8314.92,
+        "mv_eur": 543323.69,
+        "pl": 12230.13,
         "qty": null
       },
       {
         "isin": "US31428X1063",
         "name": "FEDEX CORP.        DL-,10",
-        "mv_eur": 150110.33,
-        "pl": 41263.02,
+        "mv_eur": 153110.02,
+        "pl": 43647.32,
         "qty": null
       },
       {
         "isin": "US3143521058",
         "name": "FEDEX FGHT HLDG CO. O.N.",
-        "mv_eur": 29217.5,
-        "pl": 5012.13,
+        "mv_eur": 30508.77,
+        "pl": 6166.56,
         "qty": null
       },
       {
         "isin": "US3453708600",
         "name": "FORD MOTOR         DL-,01",
-        "mv_eur": 96615.71,
-        "pl": -499.66,
+        "mv_eur": 97004.34,
+        "pl": -660.08,
         "qty": null
       },
       {
         "isin": "US3682872078",
         "name": "GAZPROM ADR SP./2 RL 5L 5",
-        "mv_eur": 5074.46,
-        "pl": -35312.88,
+        "mv_eur": 5103.15,
+        "pl": -35512.52,
         "qty": null
       },
       {
         "isin": "US36828A1016",
         "name": "GE VERNOVA INC.",
-        "mv_eur": 200976.0,
-        "pl": 172349.53,
+        "mv_eur": 213368.03,
+        "pl": 184579.72,
         "qty": null
       },
       {
         "isin": "US3696043013",
         "name": "GE AEROSPACE      DL -,06",
-        "mv_eur": 354455.12,
-        "pl": 239534.89,
+        "mv_eur": 364998.07,
+        "pl": 249428.12,
         "qty": null
       },
       {
         "isin": "US37045V1008",
         "name": "GENERAL MOTORS     DL-,01",
-        "mv_eur": 94338.33,
-        "pl": 70728.31,
+        "mv_eur": 93997.78,
+        "pl": 70254.28,
         "qty": null
       },
       {
         "isin": "US42824C1099",
         "name": "HEWLETT PACKARD ENT.",
-        "mv_eur": 240154.89,
-        "pl": 87041.7,
+        "mv_eur": 252187.53,
+        "pl": 98208.7,
         "qty": null
       },
       {
         "isin": "US43300A2033",
         "name": "HILTON WORLD.HDGS DL -,01",
-        "mv_eur": 1291255.29,
-        "pl": 566739.87,
+        "mv_eur": 1294170.55,
+        "pl": 565559.0,
         "qty": null
       },
       {
         "isin": "US43849R1059",
         "name": "HONEYWELL AEROSPACE INC.",
-        "mv_eur": 30488.05,
-        "pl": -1772.03,
+        "mv_eur": 30137.21,
+        "pl": -2305.26,
         "qty": null
       },
       {
         "isin": "US4385162056",
         "name": "HONEYWELL INTL NEW O.N.",
-        "mv_eur": 41562.7,
-        "pl": 5951.47,
+        "mv_eur": 41742.8,
+        "pl": 5930.24,
         "qty": null
       },
       {
         "isin": "US4581401001",
         "name": "INTEL CORP.       DL-,001",
-        "mv_eur": 338224.23,
-        "pl": 27840.33,
+        "mv_eur": 350802.72,
+        "pl": 38664.03,
         "qty": null
       },
       {
         "isin": "US4592001014",
         "name": "INTL BUS. MACH.    DL-,20",
-        "mv_eur": 1805125.28,
-        "pl": 463372.34,
+        "mv_eur": 1794549.0,
+        "pl": 445210.31,
         "qty": null
       },
       {
         "isin": "US46266C1053",
         "name": "IQVIA HLDGS        DL-,01",
-        "mv_eur": 310041.96,
-        "pl": -31816.59,
+        "mv_eur": 318421.03,
+        "pl": -25370.25,
         "qty": null
       },
       {
         "isin": "US46284V1017",
         "name": "IRON MOUNTAIN (NEW)DL-,01",
-        "mv_eur": 1001100.45,
-        "pl": 19133.72,
+        "mv_eur": 1014188.47,
+        "pl": 26670.08,
         "qty": null
       },
       {
         "isin": "US4781601046",
         "name": "JOHNSON + JOHNSON    DL 1",
-        "mv_eur": 1067587.08,
-        "pl": 508180.94,
+        "mv_eur": 1055892.11,
+        "pl": 493323.3,
         "qty": null
       },
       {
         "isin": "US4943681035",
         "name": "KIMBERLY-CLARK    DL 1,25",
-        "mv_eur": 226500.05,
-        "pl": -57915.6,
+        "mv_eur": 225283.6,
+        "pl": -60740.02,
         "qty": null
       },
       {
         "isin": "US5007541064",
         "name": "KRAFT HEINZ CO.DL -,01",
-        "mv_eur": 161925.71,
-        "pl": -47945.24,
+        "mv_eur": 155833.29,
+        "pl": -55224.19,
         "qty": null
       },
       {
         "isin": "US5128073062",
         "name": "LAM RESEARCH CORP. NEW",
-        "mv_eur": 2025627.31,
-        "pl": 1486437.48,
+        "mv_eur": 2094061.41,
+        "pl": 1551823.21,
         "qty": null
       },
       {
         "isin": "US5184391044",
         "name": "ESTEE LAUDER COS A DL-,01",
-        "mv_eur": 84684.44,
-        "pl": -63148.57,
+        "mv_eur": 87383.14,
+        "pl": -61285.66,
         "qty": null
       },
       {
         "isin": "US5324571083",
         "name": "ELI LILLY",
-        "mv_eur": 719132.23,
-        "pl": 659619.76,
+        "mv_eur": 724205.55,
+        "pl": 664356.62,
         "qty": null
       },
       {
         "isin": "US5717481023",
         "name": "MARSH+MCLENNAN COS.INC.D1",
-        "mv_eur": 31292.36,
-        "pl": 18911.84,
+        "mv_eur": 30994.44,
+        "pl": 18543.92,
         "qty": null
       },
       {
         "isin": "US5719032022",
         "name": "MARRIOTT INTL A    DL-,01",
-        "mv_eur": 345982.9,
-        "pl": 224276.29,
+        "mv_eur": 347889.36,
+        "pl": 225494.67,
         "qty": null
       },
       {
         "isin": "US57636Q1040",
         "name": "MASTERCARD INC.A DL-,0001",
-        "mv_eur": 435311.89,
-        "pl": 113921.55,
+        "mv_eur": 435679.15,
+        "pl": 112471.79,
         "qty": null
       },
       {
         "isin": "US5801351017",
         "name": "MCDONALDS CORP.   DL-,01",
-        "mv_eur": 962347.0,
-        "pl": 322728.08,
+        "mv_eur": 953405.5,
+        "pl": 310170.42,
         "qty": null
       },
       {
         "isin": "US58933Y1055",
         "name": "MERCK CO.          DL-,01",
-        "mv_eur": 410673.5,
-        "pl": 97261.93,
+        "mv_eur": 415450.12,
+        "pl": 100266.64,
         "qty": null
       },
       {
         "isin": "US5926881054",
         "name": "METTLER-TOLEDO INTL",
-        "mv_eur": 274973.91,
-        "pl": 33668.06,
+        "mv_eur": 280301.69,
+        "pl": 37631.59,
         "qty": null
       },
       {
         "isin": "US5949181045",
         "name": "MICROSOFT    DL-,00000625",
-        "mv_eur": 4024524.93,
-        "pl": 2236636.62,
+        "mv_eur": 4000880.31,
+        "pl": 2202883.97,
         "qty": null
       },
       {
         "isin": "US6092071058",
         "name": "MONDELEZ INTL INC. A",
-        "mv_eur": 285588.65,
-        "pl": 67932.67,
+        "mv_eur": 283770.55,
+        "pl": 64884.03,
         "qty": null
       },
       {
         "isin": "US6200763075",
         "name": "MOTOROLA SOLUTIONS DL-,01",
-        "mv_eur": 243541.18,
-        "pl": 166306.07,
+        "mv_eur": 245781.16,
+        "pl": 168109.39,
         "qty": null
       },
       {
         "isin": "US64110D1046",
         "name": "NETAPP INC.",
-        "mv_eur": 302580.91,
-        "pl": -43299.54,
+        "mv_eur": 298176.5,
+        "pl": -49659.42,
         "qty": null
       },
       {
         "isin": "US64110L1061",
         "name": "NETFLIX INC.      DL-,001",
-        "mv_eur": 318588.24,
-        "pl": 173991.97,
+        "mv_eur": 323807.32,
+        "pl": 178393.56,
         "qty": null
       },
       {
         "isin": "US67066G1040",
         "name": "NVIDIA CORP.      DL-,001",
-        "mv_eur": 1360937.49,
-        "pl": 906671.08,
+        "mv_eur": 1387366.38,
+        "pl": 930531.72,
         "qty": null
       },
       {
         "isin": "US68389X1054",
         "name": "ORACLE CORP.       DL-,01",
-        "mv_eur": 411108.13,
-        "pl": -15126.04,
+        "mv_eur": 426206.21,
+        "pl": -2437.72,
         "qty": null
       },
       {
         "isin": "US6937181088",
         "name": "PACCAR INC.          DL 1",
-        "mv_eur": 104345.59,
-        "pl": 46224.17,
+        "mv_eur": 102626.31,
+        "pl": 44176.29,
         "qty": null
       },
       {
         "isin": "US6974351057",
         "name": "PALO ALTO NETWKS DL-,0001",
-        "mv_eur": 311458.51,
-        "pl": -16836.51,
+        "mv_eur": 344988.82,
+        "pl": 14837.74,
         "qty": null
       },
       {
         "isin": "US70450Y1038",
         "name": "PAYPAL HDGS INC.DL-,0001",
-        "mv_eur": 86767.86,
-        "pl": -61767.24,
+        "mv_eur": 87287.92,
+        "pl": -62086.94,
         "qty": null
       },
       {
         "isin": "US7134481081",
         "name": "PEPSICO INC.     DL-,0166",
-        "mv_eur": 289874.13,
-        "pl": -9662.14,
+        "mv_eur": 286654.41,
+        "pl": -14575.32,
         "qty": null
       },
       {
         "isin": "US7170811035",
         "name": "PFIZER INC.        DL-,05",
-        "mv_eur": 476571.69,
-        "pl": -77440.09,
+        "mv_eur": 480442.36,
+        "pl": -76701.59,
         "qty": null
       },
       {
         "isin": "US7181721090",
         "name": "PHILIP MORRIS INTL INC.",
-        "mv_eur": 570635.95,
-        "pl": 214750.19,
+        "mv_eur": 559072.48,
+        "pl": 201174.68,
         "qty": null
       },
       {
         "isin": "US7427181091",
         "name": "PROCTER GAMBLE",
-        "mv_eur": 350634.25,
-        "pl": 138707.15,
+        "mv_eur": 352820.59,
+        "pl": 139695.33,
         "qty": null
       },
       {
         "isin": "US74743L1008",
         "name": "QNITY ELECTRONICS O.N.",
-        "mv_eur": 20800.77,
-        "pl": -2049.11,
+        "mv_eur": 21598.69,
+        "pl": -1380.38,
         "qty": null
       },
       {
         "isin": "US7475251036",
         "name": "QUALCOMM INC.    DL-,0001",
-        "mv_eur": 117169.93,
-        "pl": 23668.66,
+        "mv_eur": 112219.11,
+        "pl": 18189.22,
         "qty": null
       },
       {
         "isin": "US79466L3024",
         "name": "SALESFORCE INC.   DL-,001",
-        "mv_eur": 208003.18,
-        "pl": 63789.31,
+        "mv_eur": 204271.81,
+        "pl": 59242.61,
         "qty": null
       },
       {
         "isin": "US7960508882",
         "name": "SAMS.EL.0,5SP.GDRS144A/95",
-        "mv_eur": 1874773.07,
-        "pl": 1140812.59,
+        "mv_eur": 2016962.68,
+        "pl": 1278852.67,
         "qty": null
       },
       {
         "isin": "US83443Q1031",
         "name": "SOLSTICE ADV.MTLS DL-,001",
-        "mv_eur": 5790.95,
-        "pl": 1681.42,
+        "mv_eur": 5969.31,
+        "pl": 1836.55,
         "qty": null
       },
       {
         "isin": "US8574771031",
         "name": "STATE STREET CORP.   DL 1",
-        "mv_eur": 1169292.23,
-        "pl": 474080.04,
+        "mv_eur": 1169691.06,
+        "pl": 470548.41,
         "qty": null
       },
       {
         "isin": "US8636671013",
         "name": "STRYKER CORP.      DL-,10",
-        "mv_eur": 46751.05,
-        "pl": 21371.92,
+        "mv_eur": 45964.7,
+        "pl": 20442.09,
         "qty": null
       },
       {
         "isin": "US88160R1014",
         "name": "TESLA INC. DL -,001",
-        "mv_eur": 389780.15,
-        "pl": 250173.69,
+        "mv_eur": 405438.67,
+        "pl": 265042.93,
         "qty": null
       },
       {
         "isin": "US8835561023",
         "name": "THERMO FISH.SCIENTIF.DL 1",
-        "mv_eur": 411466.12,
-        "pl": 136447.21,
+        "mv_eur": 416736.62,
+        "pl": 140162.86,
         "qty": null
       },
       {
         "isin": "US88579Y1010",
         "name": "3M CO.             DL-,01",
-        "mv_eur": 603608.2,
-        "pl": 144929.72,
+        "mv_eur": 603243.35,
+        "pl": 141971.68,
         "qty": null
       },
       {
         "isin": "US9113121068",
         "name": "UNITED PARCEL SE.B DL-01",
-        "mv_eur": 215489.36,
-        "pl": -40744.46,
+        "mv_eur": 218516.28,
+        "pl": -39166.19,
         "qty": null
       },
       {
         "isin": "US9252831030",
         "name": "VERSANT MEDIA GRP A O.N.",
-        "mv_eur": 3888.89,
-        "pl": -3842.33,
+        "mv_eur": 3919.63,
+        "pl": -3855.3,
         "qty": null
       },
       {
         "isin": "US92826C8394",
         "name": "VISA INC. CL. A DL -,0001",
-        "mv_eur": 971462.53,
-        "pl": 353557.22,
+        "mv_eur": 975112.61,
+        "pl": 353713.9,
         "qty": null
       },
       {
         "isin": "US98956P1021",
         "name": "ZIMMER BIOMET HLDGS DL-01",
-        "mv_eur": 77526.61,
-        "pl": -4272.33,
+        "mv_eur": 76743.52,
+        "pl": -5517.88,
         "qty": null
       }
     ],
@@ -2273,7 +2287,6 @@
     "hhi": 121.9,
     "top10_weight": 27.6,
     "win_rate": 77.9,
-    "run_date": "2026-12-02",
     "holdings": [
       {
         "isin": "AT000000ETS9",
@@ -6456,7 +6469,7 @@
       }
     ],
     "nav_per_share_prev": 195.18,
-    "nav_prev": 59438938.91,
+    "nav_prev": 59934771.93,
     "price_history": [
       {
         "date": "2026-10-01",
@@ -6483,33 +6496,40 @@
         "note": "Heute (Inventarblatt)"
       }
     ],
+    "changes": {
+      "added": [],
+      "removed": [],
+      "increased": [],
+      "decreased": [],
+      "date_prev": null
+    },
     "prev_holdings": [
       {
         "isin": "AN8068571086",
         "name": "SLB LTD.           DL-,01",
-        "mv_eur": 62186.59,
-        "pl": -582.12,
+        "mv_eur": 62286.1,
+        "pl": -837.48,
         "qty": null
       },
       {
         "isin": "AT000000STR1",
         "name": "STRABAG SE AKT. O.N.",
-        "mv_eur": 438900.0,
-        "pl": 282819.32,
+        "mv_eur": 441375.0,
+        "pl": 285294.32,
         "qty": null
       },
       {
         "isin": "AT00000FACC2",
         "name": "FACC AG AKT. O.N.",
-        "mv_eur": 239626.8,
-        "pl": 113451.79,
+        "mv_eur": 246153.6,
+        "pl": 119978.59,
         "qty": null
       },
       {
         "isin": "AT0000609607",
         "name": "PORR AG /STM",
-        "mv_eur": 121502.6,
-        "pl": 71583.59,
+        "mv_eur": 121330.5,
+        "pl": 71411.49,
         "qty": null
       },
       {
@@ -6522,29 +6542,29 @@
       {
         "isin": "AT0000730007",
         "name": "ANDRITZ AKT.O.N.",
-        "mv_eur": 210938.0,
-        "pl": 67320.78,
+        "mv_eur": 213332.0,
+        "pl": 69714.78,
         "qty": null
       },
       {
         "isin": "AT0000743059",
         "name": "OMV AG  AKT. O.N.",
-        "mv_eur": 158003.3,
-        "pl": 79660.62,
+        "mv_eur": 160213.95,
+        "pl": 81871.27,
         "qty": null
       },
       {
         "isin": "AT0000746409",
         "name": "VERBUND KAT.A O.N.",
-        "mv_eur": 134837.1,
-        "pl": 14609.03,
+        "mv_eur": 135415.8,
+        "pl": 15187.73,
         "qty": null
       },
       {
         "isin": "AT0000758305",
         "name": "PALFINGER AKT.O.N.",
-        "mv_eur": 29536.2,
-        "pl": 3929.24,
+        "mv_eur": 29481.3,
+        "pl": 3874.34,
         "qty": null
       },
       {
@@ -6557,183 +6577,183 @@
       {
         "isin": "AT0000818802",
         "name": "DO + CO. AKT. O.N.",
-        "mv_eur": 73839.0,
-        "pl": 48670.97,
+        "mv_eur": 74002.0,
+        "pl": 48833.97,
         "qty": null
       },
       {
         "isin": "AT0000831706",
         "name": "WIENERBERGER AKT.O.N.",
-        "mv_eur": 17416.32,
-        "pl": -7731.71,
+        "mv_eur": 16931.28,
+        "pl": -8216.75,
         "qty": null
       },
       {
         "isin": "AT0000922554",
         "name": "ROSENBAUER INT. AKT.O.N.",
-        "mv_eur": 171253.8,
-        "pl": 41605.9,
+        "mv_eur": 175102.2,
+        "pl": 45454.3,
         "qty": null
       },
       {
         "isin": "AT0000937503",
         "name": "VOESTALPINE AG AKT. O.N.",
-        "mv_eur": 60939.12,
-        "pl": 8638.68,
+        "mv_eur": 61263.84,
+        "pl": 8963.4,
         "qty": null
       },
       {
         "isin": "BE0003739530",
         "name": "UCB S.A.",
-        "mv_eur": 327135.0,
-        "pl": 143213.95,
+        "mv_eur": 334593.0,
+        "pl": 150671.95,
         "qty": null
       },
       {
         "isin": "BE0974293251",
         "name": "ANHEUSER-BUSCH INBEV",
-        "mv_eur": 168908.64,
-        "pl": 32505.16,
+        "mv_eur": 167174.08,
+        "pl": 30770.6,
         "qty": null
       },
       {
         "isin": "BMG2004J1036",
         "name": "CARNIVAL CORP. LTD DL-,01",
-        "mv_eur": 236789.89,
-        "pl": 3220.27,
+        "mv_eur": 242273.65,
+        "pl": 7383.51,
         "qty": null
       },
       {
         "isin": "BMG611881019",
         "name": "LIBERTY GLOBAL LTD CL.A",
-        "mv_eur": 25701.54,
-        "pl": -2234.1,
+        "mv_eur": 25724.58,
+        "pl": -2369.0,
         "qty": null
       },
       {
         "isin": "CA11271J1075",
         "name": "BROOKFIELD CORP. CL.A",
-        "mv_eur": 210089.58,
-        "pl": 20942.5,
+        "mv_eur": 214845.38,
+        "pl": 24814.6,
         "qty": null
       },
       {
         "isin": "CA76131D1033",
         "name": "RESTAURANT BRANDS INTL",
-        "mv_eur": 40233.26,
-        "pl": 10588.14,
+        "mv_eur": 40543.94,
+        "pl": 10760.32,
         "qty": null
       },
       {
         "isin": "CA82509L1076",
         "name": "SHOPIFY A SUB.VTG",
-        "mv_eur": 213174.82,
-        "pl": 145845.61,
+        "mv_eur": 206908.6,
+        "pl": 139264.83,
         "qty": null
       },
       {
         "isin": "CH0010570767",
         "name": "LINDT SPRUENGLI PS  SF 10",
-        "mv_eur": 36113.24,
-        "pl": -5880.23,
+        "mv_eur": 35131.74,
+        "pl": -6786.14,
         "qty": null
       },
       {
         "isin": "CH0011075394",
         "name": "ZURICH INSUR.GR.NA.SF0,10",
-        "mv_eur": 343046.67,
-        "pl": 123770.82,
+        "mv_eur": 343693.85,
+        "pl": 124812.75,
         "qty": null
       },
       {
         "isin": "CH0012005267",
         "name": "NOVARTIS NAM.     SF 0,49",
-        "mv_eur": 345653.62,
-        "pl": 108926.66,
+        "mv_eur": 337620.58,
+        "pl": 101319.79,
         "qty": null
       },
       {
         "isin": "CH0012221716",
         "name": "ABB LTD. NA     SF 0,12",
-        "mv_eur": 138464.29,
-        "pl": 81744.58,
+        "mv_eur": 142125.58,
+        "pl": 85507.98,
         "qty": null
       },
       {
         "isin": "CH0012549785",
         "name": "SONOVA HLDG AG NA.SF 0,05",
-        "mv_eur": 27310.53,
-        "pl": -2880.57,
+        "mv_eur": 27413.23,
+        "pl": -2723.52,
         "qty": null
       },
       {
         "isin": "CH0014852781",
         "name": "SWISS LIFE HLDG NA SF0,10",
-        "mv_eur": 73351.62,
-        "pl": 39131.55,
+        "mv_eur": 73204.52,
+        "pl": 39046.05,
         "qty": null
       },
       {
         "isin": "CH0024638196",
         "name": "SCHINDLER HLDG PS  SF-,10",
-        "mv_eur": 39138.7,
-        "pl": 5877.58,
+        "mv_eur": 38937.32,
+        "pl": 5736.08,
         "qty": null
       },
       {
         "isin": "CH0025238863",
         "name": "KUEHNE + NAGEL INTL  SF 1",
-        "mv_eur": 116293.8,
-        "pl": 13207.26,
+        "mv_eur": 116766.68,
+        "pl": 13865.72,
         "qty": null
       },
       {
         "isin": "CH0030170408",
         "name": "GEBERIT AG NA DISP. SF-10",
-        "mv_eur": 32966.88,
-        "pl": -1953.68,
+        "mv_eur": 32262.07,
+        "pl": -2595.63,
         "qty": null
       },
       {
         "isin": "CH0126881561",
         "name": "SWISS RE AG NAM.  DL -,12",
-        "mv_eur": 54962.84,
-        "pl": 25699.13,
+        "mv_eur": 55575.26,
+        "pl": 26364.23,
         "qty": null
       },
       {
         "isin": "CH0198251305",
         "name": "COCA-COLA HBC  NA.SF 6,70",
-        "mv_eur": 51845.61,
-        "pl": 25447.07,
+        "mv_eur": 51529.18,
+        "pl": 25132.22,
         "qty": null
       },
       {
         "isin": "CH0210483332",
         "name": "CIE FIN.RICHEMONT   SF 1",
-        "mv_eur": 191276.97,
-        "pl": 50645.87,
+        "mv_eur": 191697.89,
+        "pl": 51319.96,
         "qty": null
       },
       {
         "isin": "CH0244767585",
         "name": "UBS GROUP AG      SF -,10",
-        "mv_eur": 94698.22,
-        "pl": 34637.19,
+        "mv_eur": 95098.38,
+        "pl": 35145.48,
         "qty": null
       },
       {
         "isin": "CH0418792922",
         "name": "SIKA AG  NAM.     SF 0,01",
-        "mv_eur": 29962.95,
-        "pl": -7644.75,
+        "mv_eur": 30244.45,
+        "pl": -7295.55,
         "qty": null
       },
       {
         "isin": "CH1499059983",
         "name": "ROCHE HOLDING PS SF -,001",
-        "mv_eur": 168724.67,
-        "pl": 53753.92,
+        "mv_eur": 168254.21,
+        "pl": 53490.43,
         "qty": null
       },
       {
@@ -6746,260 +6766,260 @@
       {
         "isin": "DE0005140008",
         "name": "DEUTSCHE BANK AG NA O.N.",
-        "mv_eur": 415476.88,
-        "pl": 257373.17,
+        "mv_eur": 416707.72,
+        "pl": 258604.01,
         "qty": null
       },
       {
         "isin": "DE0005158703",
         "name": "BECHTLE AG O.N.",
-        "mv_eur": 15600.24,
-        "pl": -10856.79,
+        "mv_eur": 15286.76,
+        "pl": -11170.27,
         "qty": null
       },
       {
         "isin": "DE0005190003",
         "name": "BAY.MOTOREN WERKE AG ST",
-        "mv_eur": 200969.16,
-        "pl": -80686.36,
+        "mv_eur": 200489.52,
+        "pl": -81166.0,
         "qty": null
       },
       {
         "isin": "DE0005200000",
         "name": "BEIERSDORF AG O.N.",
-        "mv_eur": 237794.76,
-        "pl": -12135.91,
+        "mv_eur": 232966.44,
+        "pl": -16964.23,
         "qty": null
       },
       {
         "isin": "DE0005439004",
         "name": "CONTINENTAL AG O.N.",
-        "mv_eur": 151934.3,
-        "pl": 39025.88,
+        "mv_eur": 151418.54,
+        "pl": 38510.12,
         "qty": null
       },
       {
         "isin": "DE0005470306",
         "name": "CTS EVENTIM KGAA",
-        "mv_eur": 104085.0,
-        "pl": -21612.55,
+        "mv_eur": 103437.0,
+        "pl": -22260.55,
         "qty": null
       },
       {
         "isin": "DE0005552004",
         "name": "DHL AG",
-        "mv_eur": 282842.5,
-        "pl": 106787.55,
+        "mv_eur": 286777.7,
+        "pl": 110722.75,
         "qty": null
       },
       {
         "isin": "DE0005557508",
         "name": "DT.TELEKOM AG NA",
-        "mv_eur": 1082855.52,
-        "pl": 321199.75,
+        "mv_eur": 1072946.52,
+        "pl": 311290.75,
         "qty": null
       },
       {
         "isin": "DE0005773303",
         "name": "FRAPORT AG FFM.AIRPORT",
-        "mv_eur": 38445.6,
-        "pl": 9894.28,
+        "mv_eur": 38156.1,
+        "pl": 9604.78,
         "qty": null
       },
       {
         "isin": "DE0005785802",
         "name": "FRESEN.MED.CARE AG INH ON",
-        "mv_eur": 53731.08,
-        "pl": -9709.94,
+        "mv_eur": 52593.84,
+        "pl": -10847.18,
         "qty": null
       },
       {
         "isin": "DE0005810055",
         "name": "DEUTSCHE BOERSE NA O.N.",
-        "mv_eur": 383760.0,
-        "pl": 203644.81,
+        "mv_eur": 382680.0,
+        "pl": 202564.81,
         "qty": null
       },
       {
         "isin": "DE0006048432",
         "name": "HENKEL AG+CO.KGAA VZO",
-        "mv_eur": 364861.02,
-        "pl": 39890.96,
+        "mv_eur": 363954.84,
+        "pl": 38984.78,
         "qty": null
       },
       {
         "isin": "DE0006070006",
         "name": "HOCHTIEF AG",
-        "mv_eur": 123586.8,
-        "pl": 97659.76,
+        "mv_eur": 126193.2,
+        "pl": 100266.16,
         "qty": null
       },
       {
         "isin": "DE0006231004",
         "name": "INFINEON TECH.AG NA O.N.",
-        "mv_eur": 549191.72,
-        "pl": 117171.94,
+        "mv_eur": 560935.76,
+        "pl": 128915.98,
         "qty": null
       },
       {
         "isin": "DE0006452907",
         "name": "NEMETSCHEK SE O.N.",
-        "mv_eur": 85897.3,
-        "pl": -41398.07,
+        "mv_eur": 82667.5,
+        "pl": -44627.87,
         "qty": null
       },
       {
         "isin": "DE0006599905",
         "name": "MERCK KGAA O.N.",
-        "mv_eur": 603301.5,
-        "pl": -17191.52,
+        "mv_eur": 601100.4,
+        "pl": -19392.62,
         "qty": null
       },
       {
         "isin": "DE0006602006",
         "name": "GEA GROUP AG",
-        "mv_eur": 50862.0,
-        "pl": 21722.04,
+        "mv_eur": 51192.75,
+        "pl": 22052.79,
         "qty": null
       },
       {
         "isin": "DE0006766504",
         "name": "AURUBIS AG",
-        "mv_eur": 225135.6,
-        "pl": 101425.23,
+        "mv_eur": 226896.0,
+        "pl": 103185.63,
         "qty": null
       },
       {
         "isin": "DE0006969603",
         "name": "PUMA SE",
-        "mv_eur": 21193.9,
-        "pl": -34392.8,
+        "mv_eur": 20839.0,
+        "pl": -34747.7,
         "qty": null
       },
       {
         "isin": "DE0007030009",
         "name": "RHEINMETALL AG",
-        "mv_eur": 109171.8,
-        "pl": 98392.36,
+        "mv_eur": 106867.2,
+        "pl": 96087.76,
         "qty": null
       },
       {
         "isin": "DE0007100000",
         "name": "MERCEDES-BENZ GRP NA O.N.",
-        "mv_eur": 137805.1,
-        "pl": -65418.09,
+        "mv_eur": 136053.79,
+        "pl": -67169.4,
         "qty": null
       },
       {
         "isin": "DE0007164600",
         "name": "SAP SE O.N.",
-        "mv_eur": 1382783.52,
-        "pl": 552141.03,
+        "mv_eur": 1359600.48,
+        "pl": 528957.99,
         "qty": null
       },
       {
         "isin": "DE0007236101",
         "name": "SIEMENS AG  NA O.N.",
-        "mv_eur": 814382.4,
-        "pl": 504755.93,
+        "mv_eur": 815349.6,
+        "pl": 505723.13,
         "qty": null
       },
       {
         "isin": "DE0007493991",
         "name": "STROEER SE + CO. KGAA",
-        "mv_eur": 90862.56,
-        "pl": -42928.77,
+        "mv_eur": 92077.8,
+        "pl": -41713.53,
         "qty": null
       },
       {
         "isin": "DE0007500001",
         "name": "THYSSENKRUPP AG O.N.",
-        "mv_eur": 84315.3,
-        "pl": 44571.08,
+        "mv_eur": 84391.5,
+        "pl": 44647.28,
         "qty": null
       },
       {
         "isin": "DE0008232125",
         "name": "LUFTHANSA AG VNA O.N.",
-        "mv_eur": 53809.15,
-        "pl": -6095.58,
+        "mv_eur": 53870.59,
+        "pl": -6034.14,
         "qty": null
       },
       {
         "isin": "DE0008402215",
         "name": "HANNOVER RUECK SE NA O.N.",
-        "mv_eur": 107748.0,
-        "pl": 53834.09,
+        "mv_eur": 108405.0,
+        "pl": 54491.09,
         "qty": null
       },
       {
         "isin": "DE0008404005",
         "name": "ALLIANZ SE NA O.N.",
-        "mv_eur": 2297537.2,
-        "pl": 1186804.58,
+        "mv_eur": 2314394.4,
+        "pl": 1203661.78,
         "qty": null
       },
       {
         "isin": "DE0008430026",
         "name": "MUENCH.RUECKVERS. NA O.N.",
-        "mv_eur": 1019181.4,
-        "pl": 501570.41,
+        "mv_eur": 1015699.4,
+        "pl": 498088.41,
         "qty": null
       },
       {
         "isin": "DE000A0D9PT0",
         "name": "MTU AERO ENGINES NA O.N.",
-        "mv_eur": 124926.7,
-        "pl": 34708.29,
+        "mv_eur": 118608.0,
+        "pl": 28389.59,
         "qty": null
       },
       {
         "isin": "DE000A0HN5C6",
         "name": "DEUTSCHE WOHNEN SE INH",
-        "mv_eur": 89465.46,
-        "pl": -32414.0,
+        "mv_eur": 88604.18,
+        "pl": -33275.28,
         "qty": null
       },
       {
         "isin": "DE000A12DM80",
         "name": "SCOUT24 SE NA O.N.",
-        "mv_eur": 34601.4,
-        "pl": 7389.66,
+        "mv_eur": 33803.85,
+        "pl": 6592.11,
         "qty": null
       },
       {
         "isin": "DE000A13SX22",
         "name": "HELLA GMBH+CO. KGAA O.N.",
-        "mv_eur": 102738.1,
-        "pl": -19796.57,
+        "mv_eur": 100867.3,
+        "pl": -21667.37,
         "qty": null
       },
       {
         "isin": "DE000A1DAHH0",
         "name": "BRENNTAG SE NA O.N.",
-        "mv_eur": 88610.3,
-        "pl": -19811.25,
+        "mv_eur": 88641.6,
+        "pl": -19779.95,
         "qty": null
       },
       {
         "isin": "DE000A1EWWW0",
         "name": "ADIDAS AG NA O.N.",
-        "mv_eur": 215052.45,
-        "pl": -30705.6,
+        "mv_eur": 210784.8,
+        "pl": -34973.25,
         "qty": null
       },
       {
         "isin": "DE000A1J5RX9",
         "name": "TELEFONICA DTLD HLDG NA",
-        "mv_eur": 27017.76,
-        "pl": -22100.89,
+        "mv_eur": 29028.01,
+        "pl": -20090.64,
         "qty": null
       },
       {
         "isin": "DE000A1ML7J1",
         "name": "VONOVIA SE NA O.N.",
-        "mv_eur": 356422.65,
-        "pl": -218099.16,
+        "mv_eur": 351814.6,
+        "pl": -222707.21,
         "qty": null
       },
       {
@@ -7012,736 +7032,736 @@
       {
         "isin": "DE000AUM0V10",
         "name": "AUMOVIO SE NA O.N.",
-        "mv_eur": 32841.25,
-        "pl": -9809.11,
+        "mv_eur": 33808.75,
+        "pl": -8841.61,
         "qty": null
       },
       {
         "isin": "DE000BASF111",
         "name": "BASF SE NA O.N.",
-        "mv_eur": 148385.44,
-        "pl": 5773.36,
+        "mv_eur": 149794.72,
+        "pl": 7182.64,
         "qty": null
       },
       {
         "isin": "DE000BAY0017",
         "name": "BAYER AG NA O.N.",
-        "mv_eur": 311609.7,
-        "pl": 17600.38,
+        "mv_eur": 309959.1,
+        "pl": 15949.78,
         "qty": null
       },
       {
         "isin": "DE000CBK1001",
         "name": "COMMERZBANK AG",
-        "mv_eur": 398835.36,
-        "pl": 307181.77,
+        "mv_eur": 392120.96,
+        "pl": 300467.37,
         "qty": null
       },
       {
         "isin": "DE000DTR0CK8",
         "name": "DAIMLER TRUCK HLDG NA ON",
-        "mv_eur": 185244.0,
-        "pl": 34425.77,
+        "mv_eur": 181022.16,
+        "pl": 30203.93,
         "qty": null
       },
       {
         "isin": "DE000ENAG999",
         "name": "E.ON SE NA O.N.",
-        "mv_eur": 457122.56,
-        "pl": 207750.45,
+        "mv_eur": 458696.34,
+        "pl": 209324.23,
         "qty": null
       },
       {
         "isin": "DE000ENER6Y0",
         "name": "SIEMENS ENERGY AG NA O.N.",
-        "mv_eur": 354798.86,
-        "pl": 300811.36,
+        "mv_eur": 361348.26,
+        "pl": 307360.76,
         "qty": null
       },
       {
         "isin": "DE000EVNK013",
         "name": "EVONIK INDUSTRIES NA O.N.",
-        "mv_eur": 140394.66,
-        "pl": -8994.53,
+        "mv_eur": 142224.9,
+        "pl": -7164.29,
         "qty": null
       },
       {
         "isin": "DE000FRE5EN2",
         "name": "FRESENIUS SE+CO.KGAA O.N.",
-        "mv_eur": 316688.4,
-        "pl": 82540.48,
+        "mv_eur": 311082.24,
+        "pl": 76934.32,
         "qty": null
       },
       {
         "isin": "DE000KBX1006",
         "name": "KNORR-BREMSE AG  INH O.N.",
-        "mv_eur": 69154.65,
-        "pl": 18318.03,
+        "mv_eur": 68760.3,
+        "pl": 17923.68,
         "qty": null
       },
       {
         "isin": "DE000LED4000",
         "name": "OSRAM LICHT AG NA O.N.",
-        "mv_eur": 25324.0,
-        "pl": -2673.02,
+        "mv_eur": 25226.6,
+        "pl": -2770.42,
         "qty": null
       },
       {
         "isin": "DE000LEG1110",
         "name": "LEG IMMOBILIEN SE NA O.N.",
-        "mv_eur": 48303.45,
-        "pl": -1318.3,
+        "mv_eur": 47541.0,
+        "pl": -2080.75,
         "qty": null
       },
       {
         "isin": "DE000SHL1006",
         "name": "SIEMENS HEALTH.AG NA O.N.",
-        "mv_eur": 175600.02,
-        "pl": -38966.36,
+        "mv_eur": 173300.64,
+        "pl": -41265.74,
         "qty": null
       },
       {
         "isin": "DE000SYM9999",
         "name": "SYMRISE AG INH. O.N.",
-        "mv_eur": 151905.0,
-        "pl": -35671.58,
+        "mv_eur": 151873.84,
+        "pl": -35702.74,
         "qty": null
       },
       {
         "isin": "DE000TKCC1S8",
         "name": "TK ACCELIS GROUP INH.",
-        "mv_eur": 8557.26,
-        "pl": 4448.37,
+        "mv_eur": 8945.88,
+        "pl": 4836.99,
         "qty": null
       },
       {
         "isin": "DE000TKMS001",
         "name": "TKMS AG + CO. KGAA O.N.",
-        "mv_eur": 29794.2,
-        "pl": 7566.15,
+        "mv_eur": 30251.4,
+        "pl": 8023.35,
         "qty": null
       },
       {
         "isin": "DE000WCH8881",
         "name": "WACKER CHEMIE        O.N.",
-        "mv_eur": 99789.45,
-        "pl": -14773.62,
+        "mv_eur": 101357.85,
+        "pl": -13205.22,
         "qty": null
       },
       {
         "isin": "DE000ZAL1111",
         "name": "ZALANDO SE",
-        "mv_eur": 120692.18,
-        "pl": 4582.89,
+        "mv_eur": 118426.42,
+        "pl": 2317.13,
         "qty": null
       },
       {
         "isin": "DK0010181759",
         "name": "CARLSBERG A/S NAM. B DK20",
-        "mv_eur": 109396.16,
-        "pl": 10617.96,
+        "mv_eur": 108244.6,
+        "pl": 9467.06,
         "qty": null
       },
       {
         "isin": "DK0010244508",
         "name": "A.P.MOELL.-M.NAM B DK1000",
-        "mv_eur": 111160.77,
-        "pl": 38661.69,
+        "mv_eur": 116050.61,
+        "pl": 43552.01,
         "qty": null
       },
       {
         "isin": "DK0062498333",
         "name": "NOVO-NORDISK AS B  DK 0,1",
-        "mv_eur": 31088.08,
-        "pl": 6035.31,
+        "mv_eur": 31049.1,
+        "pl": 5996.5,
         "qty": null
       },
       {
         "isin": "ES0113900J37",
         "name": "BCO SANTANDER N.EO0,5",
-        "mv_eur": 536084.05,
-        "pl": 405684.12,
+        "mv_eur": 533428.7,
+        "pl": 403028.77,
         "qty": null
       },
       {
         "isin": "ES0148396007",
         "name": "INDITEX INH.      EO 0,03",
-        "mv_eur": 146130.88,
-        "pl": 12400.53,
+        "mv_eur": 144137.28,
+        "pl": 10406.93,
         "qty": null
       },
       {
         "isin": "ES0178430E18",
         "name": "TELEFONICA INH.      EO 1",
-        "mv_eur": 89547.44,
-        "pl": -11577.88,
+        "mv_eur": 87779.38,
+        "pl": -13345.94,
         "qty": null
       },
       {
         "isin": "FI0009000681",
         "name": "NOKIA OYJ EO-,06",
-        "mv_eur": 222104.75,
-        "pl": 95791.57,
+        "mv_eur": 234607.76,
+        "pl": 108294.58,
         "qty": null
       },
       {
         "isin": "FI0009005961",
         "name": "STORA ENSO OYJ R EO 1,70",
-        "mv_eur": 58715.45,
-        "pl": -21824.08,
+        "mv_eur": 58264.09,
+        "pl": -22275.44,
         "qty": null
       },
       {
         "isin": "FI4000603337",
         "name": "UPM KYMMENE       EO 1",
-        "mv_eur": 21822.36,
-        "pl": -8274.18,
+        "mv_eur": 21433.92,
+        "pl": -8662.62,
         "qty": null
       },
       {
         "isin": "FI4000603345",
         "name": "WISA GROUP OYJ O.N.",
-        "mv_eur": 518.92,
-        "pl": -156.19,
+        "mv_eur": 509.95,
+        "pl": -165.16,
         "qty": null
       },
       {
         "isin": "FR0000052292",
         "name": "HERMES INTERNATIONAL O.N.",
-        "mv_eur": 38505.0,
-        "pl": 13358.99,
+        "mv_eur": 38070.0,
+        "pl": 12923.99,
         "qty": null
       },
       {
         "isin": "FR0000120073",
         "name": "AIR LIQUIDE INH. EO 5,50",
-        "mv_eur": 63346.8,
-        "pl": 30146.26,
+        "mv_eur": 63452.4,
+        "pl": 30251.86,
         "qty": null
       },
       {
         "isin": "FR0000120271",
         "name": "TOTALENERGIES SE  EO 2,50",
-        "mv_eur": 614417.76,
-        "pl": 191193.18,
+        "mv_eur": 618953.94,
+        "pl": 195729.36,
         "qty": null
       },
       {
         "isin": "FR0000120321",
         "name": "L OREAL    INH.    EO 0,2",
-        "mv_eur": 201041.4,
-        "pl": 27382.4,
+        "mv_eur": 202083.3,
+        "pl": 28424.3,
         "qty": null
       },
       {
         "isin": "FR0000120578",
         "name": "SANOFI SA INHABER    EO 2",
-        "mv_eur": 141885.45,
-        "pl": 10421.83,
+        "mv_eur": 142321.35,
+        "pl": 10857.73,
         "qty": null
       },
       {
         "isin": "FR0000120628",
         "name": "AXA S.A. INH.     EO 2,29",
-        "mv_eur": 592236.04,
-        "pl": 286457.73,
+        "mv_eur": 590686.36,
+        "pl": 284908.05,
         "qty": null
       },
       {
         "isin": "FR0000120644",
         "name": "DANONE S.A. EO -,25",
-        "mv_eur": 36109.5,
-        "pl": 8412.36,
+        "mv_eur": 35521.5,
+        "pl": 7824.36,
         "qty": null
       },
       {
         "isin": "FR0000121014",
         "name": "LVMH               EO 0,3",
-        "mv_eur": 21651.3,
-        "pl": -7082.91,
+        "mv_eur": 21370.5,
+        "pl": -7363.71,
         "qty": null
       },
       {
         "isin": "FR0000121220",
         "name": "SODEXO S.A. INH.     EO 4",
-        "mv_eur": 18818.5,
-        "pl": 658.82,
+        "mv_eur": 18925.25,
+        "pl": 765.57,
         "qty": null
       },
       {
         "isin": "FR0000121329",
         "name": "THALES S.A.          EO 3",
-        "mv_eur": 72477.6,
-        "pl": 45466.81,
+        "mv_eur": 72083.7,
+        "pl": 45072.91,
         "qty": null
       },
       {
         "isin": "FR0000121667",
         "name": "ESSILORLUXO. INH. EO -,18",
-        "mv_eur": 27522.9,
-        "pl": 2331.9,
+        "mv_eur": 26712.0,
+        "pl": 1521.0,
         "qty": null
       },
       {
         "isin": "FR0000121972",
         "name": "SCHNEIDER ELEC. INH. EO 4",
-        "mv_eur": 88960.8,
-        "pl": 27180.22,
+        "mv_eur": 91041.4,
+        "pl": 29260.82,
         "qty": null
       },
       {
         "isin": "FR0000124141",
         "name": "VEOLIA ENVIRONNE. EO 5",
-        "mv_eur": 129845.76,
-        "pl": 21750.65,
+        "mv_eur": 130291.2,
+        "pl": 22196.09,
         "qty": null
       },
       {
         "isin": "FR0000125007",
         "name": "ST GOBAIN            EO 4",
-        "mv_eur": 53296.1,
-        "pl": 15245.29,
+        "mv_eur": 52438.1,
+        "pl": 14387.29,
         "qty": null
       },
       {
         "isin": "FR0000125486",
         "name": "VINCI S.A. INH.   EO 2,50",
-        "mv_eur": 28619.2,
-        "pl": 6997.18,
+        "mv_eur": 28532.4,
+        "pl": 6910.38,
         "qty": null
       },
       {
         "isin": "FR0000130577",
         "name": "PUBLICIS GRP INH. EO 0,40",
-        "mv_eur": 159620.75,
-        "pl": 9837.95,
+        "mv_eur": 157599.25,
+        "pl": 7816.45,
         "qty": null
       },
       {
         "isin": "FR0000130809",
         "name": "STE GENERALE INH. EO 1,25",
-        "mv_eur": 115608.52,
-        "pl": 75486.79,
+        "mv_eur": 115895.88,
+        "pl": 75774.15,
         "qty": null
       },
       {
         "isin": "FR0000131104",
         "name": "BNP PARIBAS INH.     EO 2",
-        "mv_eur": 207187.68,
-        "pl": 71800.22,
+        "mv_eur": 205880.36,
+        "pl": 70492.9,
         "qty": null
       },
       {
         "isin": "FR0004125920",
         "name": "AMUNDI S.A.      EO 2,50",
-        "mv_eur": 242825.4,
-        "pl": 66013.47,
+        "mv_eur": 246575.1,
+        "pl": 69763.17,
         "qty": null
       },
       {
         "isin": "FR0010208488",
         "name": "ENGIE S.A. INH.      EO 1",
-        "mv_eur": 116368.02,
-        "pl": 52094.78,
+        "mv_eur": 117484.26,
+        "pl": 53211.02,
         "qty": null
       },
       {
         "isin": "FR001400AJ45",
         "name": "MICHELIN  NOM.    EO -,50",
-        "mv_eur": 29318.6,
-        "pl": -463.99,
+        "mv_eur": 29281.0,
+        "pl": -501.59,
         "qty": null
       },
       {
         "isin": "GB0002374006",
         "name": "DIAGEO PLC LS-,28935185",
-        "mv_eur": 94535.35,
-        "pl": -40067.49,
+        "mv_eur": 93578.04,
+        "pl": -41016.74,
         "qty": null
       },
       {
         "isin": "GB0004544929",
         "name": "IMPERIAL BRANDS PLC LS-10",
-        "mv_eur": 57695.24,
-        "pl": 31712.66,
+        "mv_eur": 58748.23,
+        "pl": 32767.21,
         "qty": null
       },
       {
         "isin": "GB0005405286",
         "name": "HSBC HLDGS PLC     DL-,50",
-        "mv_eur": 222889.29,
-        "pl": 118224.24,
+        "mv_eur": 221224.74,
+        "pl": 116565.95,
         "qty": null
       },
       {
         "isin": "GB0006731235",
         "name": "ASSOC. BR. FOODS LS-,0568",
-        "mv_eur": 82588.87,
-        "pl": -19534.87,
+        "mv_eur": 80065.87,
+        "pl": -22051.75,
         "qty": null
       },
       {
         "isin": "GB0007980591",
         "name": "BP PLC             DL-,25",
-        "mv_eur": 166064.81,
-        "pl": 58632.5,
+        "mv_eur": 169306.11,
+        "pl": 61880.23,
         "qty": null
       },
       {
         "isin": "GB0009895292",
         "name": "ASTRAZENECA PLC    DL-,25",
-        "mv_eur": 61058.52,
-        "pl": 31690.09,
+        "mv_eur": 60573.91,
+        "pl": 31207.24,
         "qty": null
       },
       {
         "isin": "GB0031348658",
         "name": "BARCLAYS PLC      LS 0,25",
-        "mv_eur": 257113.68,
-        "pl": 119186.19,
+        "mv_eur": 257160.83,
+        "pl": 119241.6,
         "qty": null
       },
       {
         "isin": "GB00BD6K4575",
         "name": "COMPASS GROUP    LS-,1105",
-        "mv_eur": 153858.06,
-        "pl": 39398.05,
+        "mv_eur": 151615.44,
+        "pl": 36508.32,
         "qty": null
       },
       {
         "isin": "GB00BDCPN049",
         "name": "COCA-COLA EU.PA.  EO -,01",
-        "mv_eur": 71875.28,
-        "pl": 35750.5,
+        "mv_eur": 71320.41,
+        "pl": 34991.39,
         "qty": null
       },
       {
         "isin": "GB00BH4HKS39",
         "name": "VODAFONE GROUP PLC",
-        "mv_eur": 250044.16,
-        "pl": 51082.58,
+        "mv_eur": 251047.15,
+        "pl": 52085.57,
         "qty": null
       },
       {
         "isin": "GB00BN7SWP63",
         "name": "GSK PLC  LS-,3125",
-        "mv_eur": 112303.14,
-        "pl": 34067.22,
+        "mv_eur": 112498.75,
+        "pl": 34267.51,
         "qty": null
       },
       {
         "isin": "GB00BP6MXD84",
         "name": "SHELL PLC           EO-07",
-        "mv_eur": 870744.23,
-        "pl": 341029.93,
+        "mv_eur": 880597.2,
+        "pl": 350882.9,
         "qty": null
       },
       {
         "isin": "GB00BSZBP530",
         "name": "RECKITT BENCK.LS-,1041666",
-        "mv_eur": 170327.88,
-        "pl": 1775.39,
+        "mv_eur": 169077.5,
+        "pl": 535.11,
         "qty": null
       },
       {
         "isin": "GB00BVZK7T90",
         "name": "UNILEVER PLC     LS -,035",
-        "mv_eur": 98410.0,
-        "pl": 17967.71,
+        "mv_eur": 97272.5,
+        "pl": 16830.21,
         "qty": null
       },
       {
         "isin": "IE0001827041",
         "name": "CRH PLC            EO-,32",
-        "mv_eur": 73002.92,
-        "pl": 43026.72,
+        "mv_eur": 72195.92,
+        "pl": 42050.24,
         "qty": null
       },
       {
         "isin": "IE000S9YS762",
         "name": "LINDE PLC        EO -,001",
-        "mv_eur": 107670.0,
-        "pl": 79498.38,
+        "mv_eur": 107936.4,
+        "pl": 79764.78,
         "qty": null
       },
       {
         "isin": "IE00B4BNMY34",
         "name": "ACCENTURE A   DL-,0000225",
-        "mv_eur": 104124.17,
-        "pl": -23720.77,
+        "mv_eur": 103201.74,
+        "pl": -25365.99,
         "qty": null
       },
       {
         "isin": "IE00B4Q5ZN47",
         "name": "JAZZ PHARMACEUT. DL-,0001",
-        "mv_eur": 324821.75,
-        "pl": 175669.48,
+        "mv_eur": 329006.12,
+        "pl": 179010.6,
         "qty": null
       },
       {
         "isin": "IE00B8KQN827",
         "name": "EATON CORP.PLC    DL -,01",
-        "mv_eur": 72694.8,
-        "pl": 41585.51,
+        "mv_eur": 74124.14,
+        "pl": 42838.97,
         "qty": null
       },
       {
         "isin": "IE00BKVD2N49",
         "name": "SEAGATE TEC.HLD.DL-,00001",
-        "mv_eur": 164459.05,
-        "pl": 94408.45,
+        "mv_eur": 182889.57,
+        "pl": 112442.94,
         "qty": null
       },
       {
         "isin": "IE00BLP1HW54",
         "name": "AON PLC A         DL -,01",
-        "mv_eur": 46183.42,
-        "pl": 18290.19,
+        "mv_eur": 45635.41,
+        "pl": 17584.48,
         "qty": null
       },
       {
         "isin": "IE00BTN1Y115",
         "name": "MEDTRONIC PLC    DL-,0001",
-        "mv_eur": 26339.25,
-        "pl": -6126.56,
+        "mv_eur": 26302.15,
+        "pl": -6347.21,
         "qty": null
       },
       {
         "isin": "IE00BY7QL619",
         "name": "JOHNSON CONTR.INTL.DL-,01",
-        "mv_eur": 389431.84,
-        "pl": 194573.45,
+        "mv_eur": 399085.88,
+        "pl": 203125.83,
         "qty": null
       },
       {
         "isin": "IL0006290147",
         "name": "TEVA PHARMACEUT.   IS 0,1",
-        "mv_eur": 218730.78,
-        "pl": 118897.82,
+        "mv_eur": 220958.74,
+        "pl": 120561.37,
         "qty": null
       },
       {
         "isin": "IT0000062072",
         "name": "GENERALI S.P.A.",
-        "mv_eur": 442783.8,
-        "pl": 271783.26,
+        "mv_eur": 443685.6,
+        "pl": 272685.06,
         "qty": null
       },
       {
         "isin": "IT0003128367",
         "name": "ENEL S.P.A.          EO 1",
-        "mv_eur": 263479.9,
-        "pl": 78161.45,
+        "mv_eur": 263752.71,
+        "pl": 78434.26,
         "qty": null
       },
       {
         "isin": "IT0003132476",
         "name": "ENI S.P.A.",
-        "mv_eur": 161356.15,
-        "pl": 80602.96,
+        "mv_eur": 162608.25,
+        "pl": 81855.06,
         "qty": null
       },
       {
         "isin": "IT0005239360",
         "name": "UNICREDIT",
-        "mv_eur": 270116.0,
-        "pl": 226802.93,
+        "mv_eur": 267449.92,
+        "pl": 224136.85,
         "qty": null
       },
       {
         "isin": "JP3122400009",
         "name": "ADVANTEST CORP.",
-        "mv_eur": 243680.9,
-        "pl": 141998.3,
+        "mv_eur": 259435.97,
+        "pl": 157306.51,
         "qty": null
       },
       {
         "isin": "JP3242800005",
         "name": "CANON INC.",
-        "mv_eur": 53518.04,
-        "pl": 34770.37,
+        "mv_eur": 53817.83,
+        "pl": 34987.77,
         "qty": null
       },
       {
         "isin": "JP3249600002",
         "name": "KYOCERA CORP.",
-        "mv_eur": 32344.89,
-        "pl": 14867.12,
+        "mv_eur": 32987.63,
+        "pl": 15433.05,
         "qty": null
       },
       {
         "isin": "JP3435000009",
         "name": "SONY GROUP CORP.",
-        "mv_eur": 147136.95,
-        "pl": 82248.25,
+        "mv_eur": 149424.49,
+        "pl": 84250.63,
         "qty": null
       },
       {
         "isin": "JP3435350008",
         "name": "SONY FINANCIAL GROUP INC.",
-        "mv_eur": 4891.23,
-        "pl": 2225.87,
+        "mv_eur": 4996.44,
+        "pl": 2319.37,
         "qty": null
       },
       {
         "isin": "JP3436100006",
         "name": "SOFTBANK GROUP CORP.",
-        "mv_eur": 75229.66,
-        "pl": 9551.61,
+        "mv_eur": 78205.95,
+        "pl": 12239.27,
         "qty": null
       },
       {
         "isin": "JP3463000004",
         "name": "TAKEDA PHARM.CO.LTD.",
-        "mv_eur": 173898.4,
-        "pl": 74221.03,
+        "mv_eur": 170950.94,
+        "pl": 70835.53,
         "qty": null
       },
       {
         "isin": "JP3481800005",
         "name": "DAIKIN IND. LTD",
-        "mv_eur": 20891.39,
-        "pl": 2225.05,
+        "mv_eur": 20899.02,
+        "pl": 2150.65,
         "qty": null
       },
       {
         "isin": "JP3633400001",
         "name": "TOYOTA MOTOR CORP.",
-        "mv_eur": 127949.66,
-        "pl": 61912.75,
+        "mv_eur": 129461.36,
+        "pl": 63134.24,
         "qty": null
       },
       {
         "isin": "JP3735400008",
         "name": "NTT INC.",
-        "mv_eur": 119430.17,
-        "pl": -5417.89,
+        "mv_eur": 120168.34,
+        "pl": -5228.38,
         "qty": null
       },
       {
         "isin": "JP3788600009",
         "name": "HITACHI LTD",
-        "mv_eur": 139150.64,
-        "pl": 46431.19,
+        "mv_eur": 149011.12,
+        "pl": 55884.2,
         "qty": null
       },
       {
         "isin": "JP3814000000",
         "name": "FUJIFILM HOLDINGS CORP.",
-        "mv_eur": 26978.29,
-        "pl": 8230.52,
+        "mv_eur": 26906.22,
+        "pl": 8076.06,
         "qty": null
       },
       {
         "isin": "JP3818000006",
         "name": "FUJITSU LTD",
-        "mv_eur": 102459.87,
-        "pl": 50233.2,
+        "mv_eur": 102996.45,
+        "pl": 50540.27,
         "qty": null
       },
       {
         "isin": "JP3830800003",
         "name": "BRIDGESTONE CORP.",
-        "mv_eur": 36808.69,
-        "pl": 17940.66,
+        "mv_eur": 36876.27,
+        "pl": 17925.33,
         "qty": null
       },
       {
         "isin": "JP3854600008",
         "name": "HONDA MOTOR",
-        "mv_eur": 30217.9,
-        "pl": 11338.18,
+        "mv_eur": 31051.36,
+        "pl": 12088.67,
         "qty": null
       },
       {
         "isin": "JP3900000005",
         "name": "MITSUBISHI HEAVY",
-        "mv_eur": 168298.45,
-        "pl": 149774.24,
+        "mv_eur": 174091.33,
+        "pl": 155485.72,
         "qty": null
       },
       {
         "isin": "NL0000009165",
         "name": "HEINEKEN          EO 1,60",
-        "mv_eur": 93950.4,
-        "pl": -1949.22,
+        "mv_eur": 93530.88,
+        "pl": -2368.74,
         "qty": null
       },
       {
         "isin": "NL0000235190",
         "name": "AIRBUS SE",
-        "mv_eur": 222993.42,
-        "pl": 93097.12,
+        "mv_eur": 220419.28,
+        "pl": 90522.98,
         "qty": null
       },
       {
         "isin": "NL0000379121",
         "name": "RANDSTAD NV       EO -,10",
-        "mv_eur": 52249.12,
-        "pl": -17056.46,
+        "mv_eur": 51128.0,
+        "pl": -18177.58,
         "qty": null
       },
       {
         "isin": "NL0009538784",
         "name": "NXP SEMICONDUCTORS EO-,20",
-        "mv_eur": 31245.17,
-        "pl": 4432.48,
+        "mv_eur": 31987.73,
+        "pl": 5023.46,
         "qty": null
       },
       {
         "isin": "NL0010545661",
         "name": "CNH INDUSTRIAL    EO -,01",
-        "mv_eur": 92786.34,
-        "pl": 16056.12,
+        "mv_eur": 93612.41,
+        "pl": 16448.39,
         "qty": null
       },
       {
         "isin": "NL0011585146",
         "name": "FERRARI N.V.",
-        "mv_eur": 53484.3,
-        "pl": 28307.17,
+        "mv_eur": 52469.0,
+        "pl": 27291.87,
         "qty": null
       },
       {
         "isin": "NL0011821202",
         "name": "ING GROEP NV      EO -,01",
-        "mv_eur": 136966.49,
-        "pl": 107446.97,
+        "mv_eur": 137517.26,
+        "pl": 107997.74,
         "qty": null
       },
       {
         "isin": "NL0012650360",
         "name": "RHI MAGNESITA N.V.",
-        "mv_eur": 59863.67,
-        "pl": 9990.22,
+        "mv_eur": 53780.55,
+        "pl": 3910.09,
         "qty": null
       },
       {
         "isin": "NL0015000IY2",
         "name": "UNIVERSAL MUSIC GROUP EO1",
-        "mv_eur": 17579.52,
-        "pl": -2515.74,
+        "mv_eur": 17337.6,
+        "pl": -2757.66,
         "qty": null
       },
       {
         "isin": "NL0015001OI1",
         "name": "MFE-MEDIAFOREU. A EO -,06",
-        "mv_eur": 31940.78,
-        "pl": -24088.19,
+        "mv_eur": 30889.52,
+        "pl": -25139.45,
         "qty": null
       },
       {
         "isin": "NL0015002MS2",
         "name": "MAGNUM I.C.CO. EO 1",
-        "mv_eur": 6598.25,
-        "pl": 1969.82,
+        "mv_eur": 6588.0,
+        "pl": 1959.57,
         "qty": null
       },
       {
         "isin": "NO0010096985",
         "name": "EQUINOR ASA       NK 2,50",
-        "mv_eur": 148822.79,
-        "pl": 28022.63,
+        "mv_eur": 152368.33,
+        "pl": 31178.47,
         "qty": null
       },
       {
@@ -7754,736 +7774,743 @@
       {
         "isin": "SE0000106270",
         "name": "HENNES + MAURITZ B SK-125",
-        "mv_eur": 107294.53,
-        "pl": 30583.48,
+        "mv_eur": 104321.5,
+        "pl": 27453.67,
         "qty": null
       },
       {
         "isin": "SE0000108227",
         "name": "SKF AB B         SK 0,625",
-        "mv_eur": 119975.42,
-        "pl": 27631.55,
+        "mv_eur": 120950.62,
+        "pl": 28418.01,
         "qty": null
       },
       {
         "isin": "SE0000108656",
         "name": "ERICSSON B (FRIA)",
-        "mv_eur": 135888.7,
-        "pl": 59210.59,
+        "mv_eur": 136039.06,
+        "pl": 59204.23,
         "qty": null
       },
       {
         "isin": "SE0000115446",
         "name": "VOLVO B (FRIA)",
-        "mv_eur": 38735.42,
-        "pl": 16353.58,
+        "mv_eur": 38383.31,
+        "pl": 15955.73,
         "qty": null
       },
       {
         "isin": "SE0000667891",
         "name": "SANDVIK AB",
-        "mv_eur": 123282.48,
-        "pl": 48782.51,
+        "mv_eur": 124530.39,
+        "pl": 49878.16,
         "qty": null
       },
       {
         "isin": "SE0007100581",
         "name": "ASSA-ABLOY AB B    SK-,33",
-        "mv_eur": 173859.32,
-        "pl": 31201.19,
+        "mv_eur": 174654.92,
+        "pl": 31705.22,
         "qty": null
       },
       {
         "isin": "SE0009922164",
         "name": "ESSITY AB B",
-        "mv_eur": 122487.09,
-        "pl": 13990.13,
+        "mv_eur": 121109.84,
+        "pl": 12391.13,
         "qty": null
       },
       {
         "isin": "SE0017486897",
         "name": "ATLAS COPCO B FRIA.  O.N.",
-        "mv_eur": 27252.58,
-        "pl": 8143.3,
+        "mv_eur": 28011.5,
+        "pl": 8863.16,
         "qty": null
       },
       {
         "isin": "SE0028329433",
         "name": "OCTAVE INT.SDRS O.N.",
-        "mv_eur": 19580.67,
-        "pl": 4816.48,
+        "mv_eur": 19243.7,
+        "pl": 4449.33,
         "qty": null
       },
       {
         "isin": "US00206R1023",
         "name": "AT + T INC.          DL 1",
-        "mv_eur": 310951.84,
-        "pl": 21952.3,
+        "mv_eur": 311227.8,
+        "pl": 20594.37,
         "qty": null
       },
       {
         "isin": "US0028241000",
         "name": "ABBOTT LABS",
-        "mv_eur": 192934.51,
-        "pl": -28481.39,
+        "mv_eur": 190721.81,
+        "pl": -31945.89,
         "qty": null
       },
       {
         "isin": "US00287Y1091",
         "name": "ABBVIE INC.        DL-,01",
-        "mv_eur": 465321.74,
-        "pl": 193907.85,
+        "mv_eur": 466701.97,
+        "pl": 193753.61,
         "qty": null
       },
       {
         "isin": "US00724F1012",
         "name": "ADOBE INC.",
-        "mv_eur": 56446.61,
-        "pl": -36195.9,
+        "mv_eur": 54744.52,
+        "pl": -38421.75,
         "qty": null
       },
       {
         "isin": "US0079031078",
         "name": "ADVANCED MIC.DEV.  DL-,01",
-        "mv_eur": 294552.64,
-        "pl": 240656.21,
+        "mv_eur": 298478.6,
+        "pl": 244277.46,
         "qty": null
       },
       {
         "isin": "US01609W1027",
         "name": "A.G.HLD.ADR8 DL-000003125",
-        "mv_eur": 68533.74,
-        "pl": -29815.61,
+        "mv_eur": 67653.13,
+        "pl": -31252.25,
         "qty": null
       },
       {
         "isin": "US02079K1079",
         "name": "ALPHABET INC.CL.C DL-,001",
-        "mv_eur": 948602.73,
-        "pl": 185899.82,
+        "mv_eur": 1021685.99,
+        "pl": 254671.05,
         "qty": null
       },
       {
         "isin": "US02209S1033",
         "name": "ALTRIA GRP INC.   DL-,333",
-        "mv_eur": 95800.6,
-        "pl": 24351.35,
+        "mv_eur": 95765.85,
+        "pl": 23912.65,
         "qty": null
       },
       {
         "isin": "US0231351067",
         "name": "AMAZON.COM INC.    DL-,01",
-        "mv_eur": 2210759.21,
-        "pl": 438573.66,
+        "mv_eur": 2263677.68,
+        "pl": 481472.88,
         "qty": null
       },
       {
         "isin": "US0258161092",
         "name": "AMER. EXPRESS     DL -,20",
-        "mv_eur": 165727.14,
-        "pl": 77058.93,
+        "mv_eur": 166374.38,
+        "pl": 77204.87,
         "qty": null
       },
       {
         "isin": "US0268747849",
         "name": "AMER.INTL GRP NEW DL 2,50",
-        "mv_eur": 56972.67,
-        "pl": 14798.61,
+        "mv_eur": 56871.39,
+        "pl": 14458.89,
         "qty": null
       },
       {
         "isin": "US03073E1055",
         "name": "CENCORA            DL-,01",
-        "mv_eur": 296052.62,
-        "pl": 105140.43,
+        "mv_eur": 293113.53,
+        "pl": 101122.0,
         "qty": null
       },
       {
         "isin": "US0311621009",
         "name": "AMGEN INC.       DL-,0001",
-        "mv_eur": 74105.47,
-        "pl": 42752.25,
+        "mv_eur": 73336.02,
+        "pl": 41805.54,
+        "qty": null
+      },
+      {
+        "isin": "US03703U1079",
+        "name": "ANTHROPIC PBC CL. A O.N.",
+        "mv_eur": 378417.13,
+        "pl": 76161.56,
         "qty": null
       },
       {
         "isin": "US0378331005",
         "name": "APPLE INC.",
-        "mv_eur": 2074645.28,
-        "pl": 930823.77,
+        "mv_eur": 2059955.87,
+        "pl": 909667.64,
         "qty": null
       },
       {
         "isin": "US0382221051",
         "name": "APPLIED MATERIALS INC.",
-        "mv_eur": 372688.55,
-        "pl": 165662.16,
+        "mv_eur": 385956.59,
+        "pl": 177759.75,
         "qty": null
       },
       {
         "isin": "US0394831020",
         "name": "ARCHER DANIELS MIDLAND",
-        "mv_eur": 174951.36,
-        "pl": 38187.72,
+        "mv_eur": 173813.2,
+        "pl": 36276.35,
         "qty": null
       },
       {
         "isin": "US0846707026",
         "name": "BERKSH. H.B NEW DL-,00333",
-        "mv_eur": 675849.6,
-        "pl": 245257.99,
+        "mv_eur": 671865.01,
+        "pl": 238839.0,
         "qty": null
       },
       {
         "isin": "US09062X1037",
         "name": "BIOGEN INC. DL -,0005",
-        "mv_eur": 84045.52,
-        "pl": 1054.86,
+        "mv_eur": 83461.78,
+        "pl": 1.92,
         "qty": null
       },
       {
         "isin": "US09260D1072",
         "name": "BLACKSTONE INC. DL-,00001",
-        "mv_eur": 80715.79,
-        "pl": 27333.89,
+        "mv_eur": 81005.74,
+        "pl": 27322.04,
         "qty": null
       },
       {
         "isin": "US09290D1019",
         "name": "BLACKROCK INC.       O.N.",
-        "mv_eur": 174945.33,
-        "pl": 59854.32,
+        "mv_eur": 175457.99,
+        "pl": 59716.3,
         "qty": null
       },
       {
         "isin": "US09857L1089",
         "name": "BOOKING HLDGS     DL-,008",
-        "mv_eur": 58426.57,
-        "pl": 25951.48,
+        "mv_eur": 58565.45,
+        "pl": 25906.75,
         "qty": null
       },
       {
         "isin": "US1101221083",
         "name": "BRISTOL-MYERS SQUIBBDL-10",
-        "mv_eur": 204487.59,
-        "pl": 52485.41,
+        "mv_eur": 209109.21,
+        "pl": 56247.67,
         "qty": null
       },
       {
         "isin": "US11135F1012",
         "name": "BROADCOM INC.     DL-,001",
-        "mv_eur": 328343.16,
-        "pl": -23623.3,
+        "mv_eur": 342843.35,
+        "pl": -11112.99,
         "qty": null
       },
       {
         "isin": "US1255231003",
         "name": "CIGNA GROUP, THE     DL 1",
-        "mv_eur": 103231.23,
-        "pl": -24471.64,
+        "mv_eur": 103498.21,
+        "pl": -24926.64,
         "qty": null
       },
       {
         "isin": "US1491231015",
         "name": "CATERPILLAR INC.     DL 1",
-        "mv_eur": 101672.4,
-        "pl": 67329.48,
+        "mv_eur": 104165.69,
+        "pl": 69628.61,
         "qty": null
       },
       {
         "isin": "US1667641005",
         "name": "CHEVRON CORP.      DL-,75",
-        "mv_eur": 141963.48,
-        "pl": 41486.58,
+        "mv_eur": 142456.97,
+        "pl": 41412.01,
         "qty": null
       },
       {
         "isin": "US17275R1023",
         "name": "CISCO SYSTEMS    DL-,001",
-        "mv_eur": 387379.39,
-        "pl": 200323.04,
+        "mv_eur": 393945.31,
+        "pl": 205831.42,
         "qty": null
       },
       {
         "isin": "US1729674242",
         "name": "CITIGROUP INC. DL -,01",
-        "mv_eur": 556843.82,
-        "pl": 183382.94,
+        "mv_eur": 567404.3,
+        "pl": 191832.02,
         "qty": null
       },
       {
         "isin": "US1912161007",
         "name": "COCA-COLA CO.      DL-,25",
-        "mv_eur": 235141.83,
-        "pl": 92116.22,
+        "mv_eur": 232926.59,
+        "pl": 89092.37,
         "qty": null
       },
       {
         "isin": "US1941621039",
         "name": "COLGATE-PALMOLIVE    DL 1",
-        "mv_eur": 85356.15,
-        "pl": 5953.04,
+        "mv_eur": 84926.64,
+        "pl": 5074.62,
         "qty": null
       },
       {
         "isin": "US20030N1019",
         "name": "COMCAST CORP.   A  DL-,01",
-        "mv_eur": 13970.36,
-        "pl": -12258.23,
+        "mv_eur": 13790.77,
+        "pl": -12586.1,
         "qty": null
       },
       {
         "isin": "US20825C1045",
         "name": "CONOCOPHILLIPS     DL-,01",
-        "mv_eur": 60524.89,
-        "pl": 10952.09,
+        "mv_eur": 61614.56,
+        "pl": 11761.5,
         "qty": null
       },
       {
         "isin": "US2358511028",
         "name": "DANAHER CORP.      DL-,01",
-        "mv_eur": 85157.67,
-        "pl": -14745.52,
+        "mv_eur": 85672.79,
+        "pl": -14795.21,
         "qty": null
       },
       {
         "isin": "US2441991054",
         "name": "DEERE CO.            DL 1",
-        "mv_eur": 71168.3,
-        "pl": 53041.14,
+        "mv_eur": 72087.0,
+        "pl": 53857.36,
         "qty": null
       },
       {
         "isin": "US24703L2025",
         "name": "DELL TECHS INC. C  DL-,01",
-        "mv_eur": 330302.48,
-        "pl": 275448.03,
+        "mv_eur": 344158.85,
+        "pl": 288994.27,
         "qty": null
       },
       {
         "isin": "US2546871060",
         "name": "DISNEY (WALT) CO.",
-        "mv_eur": 27566.05,
-        "pl": -6759.43,
+        "mv_eur": 28016.02,
+        "pl": -6503.53,
         "qty": null
       },
       {
         "isin": "US26614N2018",
         "name": "DUPONT DE NEMO. NEW O.N.",
-        "mv_eur": 21709.66,
-        "pl": 8491.22,
+        "mv_eur": 21457.6,
+        "pl": 8164.42,
         "qty": null
       },
       {
         "isin": "US2786421030",
         "name": "EBAY INC.         DL-,001",
-        "mv_eur": 84120.81,
-        "pl": 44007.52,
+        "mv_eur": 81655.34,
+        "pl": 41315.26,
         "qty": null
       },
       {
         "isin": "US2788651006",
         "name": "ECOLAB INC.          DL 1",
-        "mv_eur": 43875.11,
-        "pl": 14567.51,
+        "mv_eur": 43847.1,
+        "pl": 14373.81,
         "qty": null
       },
       {
         "isin": "US30233Q1085",
         "name": "EXX.HO.COR. O.N.",
-        "mv_eur": 83461.4,
-        "pl": 24913.38,
+        "mv_eur": 84624.93,
+        "pl": 25745.9,
         "qty": null
       },
       {
         "isin": "US30303M1027",
         "name": "META PLATF.  A DL-,000006",
-        "mv_eur": 94865.76,
-        "pl": -11046.85,
+        "mv_eur": 96086.18,
+        "pl": -10425.22,
         "qty": null
       },
       {
         "isin": "US31428X1063",
         "name": "FEDEX CORP.        DL-,10",
-        "mv_eur": 38738.15,
-        "pl": 13485.91,
+        "mv_eur": 39512.26,
+        "pl": 14117.26,
         "qty": null
       },
       {
         "isin": "US3143521058",
         "name": "FEDEX FGHT HLDG CO. O.N.",
-        "mv_eur": 7525.72,
-        "pl": 1923.15,
+        "mv_eur": 7858.32,
+        "pl": 2224.07,
         "qty": null
       },
       {
         "isin": "US3453708600",
         "name": "FORD MOTOR         DL-,01",
-        "mv_eur": 107830.44,
-        "pl": -5481.33,
+        "mv_eur": 108264.18,
+        "pl": -5688.22,
         "qty": null
       },
       {
         "isin": "US3682872078",
         "name": "GAZPROM ADR SP./2 RL 5L 5",
-        "mv_eur": 2958.15,
-        "pl": -25020.63,
+        "mv_eur": 2974.88,
+        "pl": -25162.08,
         "qty": null
       },
       {
         "isin": "US36828A1016",
         "name": "GE VERNOVA INC.",
-        "mv_eur": 67216.05,
-        "pl": 61024.29,
+        "mv_eur": 71360.54,
+        "pl": 65133.77,
         "qty": null
       },
       {
         "isin": "US3696043013",
         "name": "GE AEROSPACE      DL -,06",
-        "mv_eur": 427892.77,
-        "pl": 222285.1,
+        "mv_eur": 440620.06,
+        "pl": 233849.96,
         "qty": null
       },
       {
         "isin": "US3755581036",
         "name": "GILEAD SCIENCES   DL-,001",
-        "mv_eur": 156945.02,
-        "pl": 56699.97,
+        "mv_eur": 156102.41,
+        "pl": 55290.61,
         "qty": null
       },
       {
         "isin": "US38141G1040",
         "name": "GOLDMAN SACHS GRP INC.",
-        "mv_eur": 163473.1,
-        "pl": 62539.56,
+        "mv_eur": 167968.93,
+        "pl": 66464.75,
         "qty": null
       },
       {
         "isin": "US42824C1099",
         "name": "HEWLETT PACKARD ENT.",
-        "mv_eur": 113901.59,
-        "pl": 81713.06,
+        "mv_eur": 119608.48,
+        "pl": 87237.97,
         "qty": null
       },
       {
         "isin": "US43300A2033",
         "name": "HILTON WORLD.HDGS DL -,01",
-        "mv_eur": 79857.51,
-        "pl": 52092.29,
+        "mv_eur": 80037.8,
+        "pl": 52115.6,
         "qty": null
       },
       {
         "isin": "US43849R1059",
         "name": "HONEYWELL AEROSPACE INC.",
-        "mv_eur": 11030.85,
-        "pl": 2006.18,
+        "mv_eur": 10903.92,
+        "pl": 1828.22,
         "qty": null
       },
       {
         "isin": "US4385162056",
         "name": "HONEYWELL INTL NEW O.N.",
-        "mv_eur": 15037.76,
-        "pl": 5159.97,
+        "mv_eur": 15102.92,
+        "pl": 5169.28,
         "qty": null
       },
       {
         "isin": "US4581401001",
         "name": "INTEL CORP.       DL-,001",
-        "mv_eur": 145605.38,
-        "pl": 45221.62,
+        "mv_eur": 151020.41,
+        "pl": 50069.12,
         "qty": null
       },
       {
         "isin": "US4592001014",
         "name": "INTL BUS. MACH.    DL-,20",
-        "mv_eur": 541084.03,
-        "pl": 86356.04,
+        "mv_eur": 537913.81,
+        "pl": 80614.96,
         "qty": null
       },
       {
         "isin": "US46284V1017",
         "name": "IRON MOUNTAIN (NEW)DL-,01",
-        "mv_eur": 388458.27,
-        "pl": -14112.43,
+        "mv_eur": 393536.83,
+        "pl": -11309.84,
         "qty": null
       },
       {
         "isin": "US4781601046",
         "name": "JOHNSON + JOHNSON    DL 1",
-        "mv_eur": 531652.83,
-        "pl": 224502.46,
+        "mv_eur": 525828.79,
+        "pl": 216941.91,
         "qty": null
       },
       {
         "isin": "US4943681035",
         "name": "KIMBERLY-CLARK    DL 1,25",
-        "mv_eur": 21424.33,
-        "pl": -5908.3,
+        "mv_eur": 21309.27,
+        "pl": -6177.89,
         "qty": null
       },
       {
         "isin": "US5128073062",
         "name": "LAM RESEARCH CORP. NEW",
-        "mv_eur": 494957.63,
-        "pl": 308493.58,
+        "mv_eur": 511679.35,
+        "pl": 324161.1,
         "qty": null
       },
       {
         "isin": "US5324571083",
         "name": "ELI LILLY",
-        "mv_eur": 458208.14,
-        "pl": 385911.41,
+        "mv_eur": 461440.71,
+        "pl": 388735.25,
         "qty": null
       },
       {
         "isin": "US5719032022",
         "name": "MARRIOTT INTL A    DL-,01",
-        "mv_eur": 81973.7,
-        "pl": 54656.21,
+        "mv_eur": 82425.4,
+        "pl": 54953.47,
         "qty": null
       },
       {
         "isin": "US57636Q1040",
         "name": "MASTERCARD INC.A DL-,0001",
-        "mv_eur": 239604.44,
-        "pl": 106571.22,
+        "mv_eur": 239806.59,
+        "pl": 106021.25,
         "qty": null
       },
       {
         "isin": "US5801351017",
         "name": "MCDONALDS CORP.   DL-,01",
-        "mv_eur": 291933.45,
-        "pl": 53864.58,
+        "mv_eur": 289221.0,
+        "pl": 49806.19,
         "qty": null
       },
       {
         "isin": "US58155Q1031",
         "name": "MCKESSON           DL-,01",
-        "mv_eur": 153391.8,
-        "pl": 50826.99,
+        "mv_eur": 154399.56,
+        "pl": 51254.89,
         "qty": null
       },
       {
         "isin": "US58933Y1055",
         "name": "MERCK CO.          DL-,01",
-        "mv_eur": 81385.44,
-        "pl": 43920.07,
+        "mv_eur": 82332.05,
+        "pl": 44654.86,
         "qty": null
       },
       {
         "isin": "US5926881054",
         "name": "METTLER-TOLEDO INTL",
-        "mv_eur": 90633.86,
-        "pl": 28797.95,
+        "mv_eur": 92389.94,
+        "pl": 30204.43,
         "qty": null
       },
       {
         "isin": "US5949181045",
         "name": "MICROSOFT    DL-,00000625",
-        "mv_eur": 1594852.6,
-        "pl": 745867.14,
+        "mv_eur": 1585482.63,
+        "pl": 731697.34,
         "qty": null
       },
       {
         "isin": "US6092071058",
         "name": "MONDELEZ INTL INC. A",
-        "mv_eur": 74525.63,
-        "pl": 9737.0,
+        "mv_eur": 74051.19,
+        "pl": 8896.27,
         "qty": null
       },
       {
         "isin": "US6200763075",
         "name": "MOTOROLA SOLUTIONS DL-,01",
-        "mv_eur": 145925.49,
-        "pl": 23109.59,
+        "mv_eur": 147267.65,
+        "pl": 23757.4,
         "qty": null
       },
       {
         "isin": "US64110L1061",
         "name": "NETFLIX INC.      DL-,001",
-        "mv_eur": 93571.37,
-        "pl": 39687.49,
+        "mv_eur": 95104.25,
+        "pl": 40915.73,
         "qty": null
       },
       {
         "isin": "US6541061031",
         "name": "NIKE INC. B",
-        "mv_eur": 19820.76,
-        "pl": -48628.96,
+        "mv_eur": 19372.01,
+        "pl": -49464.7,
         "qty": null
       },
       {
         "isin": "US67066G1040",
         "name": "NVIDIA CORP.      DL-,001",
-        "mv_eur": 883171.81,
-        "pl": 754408.16,
+        "mv_eur": 900322.67,
+        "pl": 770831.04,
         "qty": null
       },
       {
         "isin": "US68389X1054",
         "name": "ORACLE CORP.       DL-,01",
-        "mv_eur": 86765.56,
-        "pl": 22500.6,
+        "mv_eur": 89952.05,
+        "pl": 25323.76,
         "qty": null
       },
       {
         "isin": "US68902V1070",
         "name": "OTIS WORLDWID.CORP DL-,01",
-        "mv_eur": 35827.51,
-        "pl": 6142.35,
+        "mv_eur": 35653.9,
+        "pl": 5800.91,
         "qty": null
       },
       {
         "isin": "US7010941042",
         "name": "PARKER-HANNIFIN   DL-,50",
-        "mv_eur": 95910.6,
-        "pl": 66534.51,
+        "mv_eur": 98410.74,
+        "pl": 68868.57,
         "qty": null
       },
       {
         "isin": "US70450Y1038",
         "name": "PAYPAL HDGS INC.DL-,0001",
-        "mv_eur": 33463.74,
-        "pl": -27810.09,
+        "mv_eur": 33664.31,
+        "pl": -27955.94,
         "qty": null
       },
       {
         "isin": "US7134481081",
         "name": "PEPSICO INC.     DL-,0166",
-        "mv_eur": 35689.02,
-        "pl": 1319.81,
+        "mv_eur": 35292.61,
+        "pl": 729.09,
         "qty": null
       },
       {
         "isin": "US7170811035",
         "name": "PFIZER INC.        DL-,05",
-        "mv_eur": 146725.68,
-        "pl": -2949.07,
+        "mv_eur": 147917.37,
+        "pl": -2603.58,
         "qty": null
       },
       {
         "isin": "US7181721090",
         "name": "PHILIP MORRIS INTL INC.",
-        "mv_eur": 332527.63,
-        "pl": 50422.93,
+        "mv_eur": 325789.23,
+        "pl": 42089.62,
         "qty": null
       },
       {
         "isin": "US7185461040",
         "name": "PHILLIPS 66        DL-,01",
-        "mv_eur": 102916.77,
-        "pl": 68699.14,
+        "mv_eur": 105123.0,
+        "pl": 70711.92,
         "qty": null
       },
       {
         "isin": "US7427181091",
         "name": "PROCTER GAMBLE",
-        "mv_eur": 294381.08,
-        "pl": 73001.25,
+        "mv_eur": 296216.66,
+        "pl": 73585.24,
         "qty": null
       },
       {
         "isin": "US74743L1008",
         "name": "QNITY ELECTRONICS O.N.",
-        "mv_eur": 23033.05,
-        "pl": 3693.84,
+        "mv_eur": 23916.59,
+        "pl": 4468.05,
         "qty": null
       },
       {
         "isin": "US7475251036",
         "name": "QUALCOMM INC.    DL-,0001",
-        "mv_eur": 38018.78,
-        "pl": 10510.4,
+        "mv_eur": 36412.36,
+        "pl": 8748.46,
         "qty": null
       },
       {
         "isin": "US79466L3024",
         "name": "SALESFORCE INC.   DL-,001",
-        "mv_eur": 63777.98,
-        "pl": 6274.09,
+        "mv_eur": 62633.87,
+        "pl": 4804.88,
         "qty": null
       },
       {
         "isin": "US7960508882",
         "name": "SAMS.EL.0,5SP.GDRS144A/95",
-        "mv_eur": 656322.5,
-        "pl": 46391.26,
+        "mv_eur": 706100.39,
+        "pl": 92720.84,
         "qty": null
       },
       {
         "isin": "US83443Q1031",
         "name": "SOLSTICE ADV.MTLS DL-,001",
-        "mv_eur": 2105.8,
-        "pl": 949.7,
+        "mv_eur": 2170.66,
+        "pl": 1008.02,
         "qty": null
       },
       {
         "isin": "US8574771031",
         "name": "STATE STREET CORP.   DL 1",
-        "mv_eur": 258036.16,
-        "pl": 130538.01,
+        "mv_eur": 258124.18,
+        "pl": 129905.21,
         "qty": null
       },
       {
         "isin": "US8636671013",
         "name": "STRYKER CORP.      DL-,10",
-        "mv_eur": 39111.99,
-        "pl": 11401.03,
+        "mv_eur": 38454.13,
+        "pl": 10586.5,
         "qty": null
       },
       {
         "isin": "US8740391003",
         "name": "TAIWAN SEMICON.MANU.ADR/5",
-        "mv_eur": 1485129.41,
-        "pl": 664774.74,
+        "mv_eur": 1544375.12,
+        "pl": 719382.48,
         "qty": null
       },
       {
         "isin": "US88160R1014",
         "name": "TESLA INC. DL -,001",
-        "mv_eur": 99821.75,
-        "pl": 28926.17,
+        "mv_eur": 103831.85,
+        "pl": 32535.45,
         "qty": null
       },
       {
         "isin": "US8835561023",
         "name": "THERMO FISH.SCIENTIF.DL 1",
-        "mv_eur": 89910.65,
-        "pl": 26245.93,
+        "mv_eur": 91062.33,
+        "pl": 27037.67,
         "qty": null
       },
       {
         "isin": "US88579Y1010",
         "name": "3M CO.             DL-,01",
-        "mv_eur": 144914.91,
-        "pl": 66499.03,
+        "mv_eur": 144827.32,
+        "pl": 65968.1,
         "qty": null
       },
       {
         "isin": "US9113121068",
         "name": "UNITED PARCEL SE.B DL-01",
-        "mv_eur": 52817.03,
-        "pl": -28807.12,
+        "mv_eur": 53558.94,
+        "pl": -28526.68,
         "qty": null
       },
       {
         "isin": "US9252831030",
         "name": "VERSANT MEDIA GRP A O.N.",
-        "mv_eur": 751.63,
-        "pl": -742.76,
+        "mv_eur": 757.57,
+        "pl": -745.27,
         "qty": null
       },
       {
         "isin": "US92826C8394",
         "name": "VISA INC. CL. A DL -,0001",
-        "mv_eur": 209685.12,
-        "pl": 112895.82,
+        "mv_eur": 210472.97,
+        "pl": 113136.46,
         "qty": null
       },
       {
         "isin": "US98956P1021",
         "name": "ZIMMER BIOMET HLDGS DL-01",
-        "mv_eur": 46334.27,
-        "pl": -10620.81,
+        "mv_eur": 45866.24,
+        "pl": -11410.84,
         "qty": null
       }
     ],
@@ -8494,7 +8521,6 @@
     "hhi": 107.0,
     "top10_weight": 25.3,
     "win_rate": 76.3,
-    "run_date": "2026-12-02",
     "holdings": [
       {
         "isin": "AN8068571086",
@@ -12755,7 +12781,7 @@
       }
     ],
     "nav_per_share_prev": 109.84,
-    "nav_prev": 27024619.43,
+    "nav_prev": 27248943.55,
     "price_history": [
       {
         "date": "2026-10-01",
@@ -12782,747 +12808,754 @@
         "note": "Heute (Inventarblatt)"
       }
     ],
+    "changes": {
+      "added": [],
+      "removed": [],
+      "increased": [],
+      "decreased": [],
+      "date_prev": null
+    },
     "prev_holdings": [
       {
         "isin": "AT0000652011",
         "name": "ERSTE GROUP BK ST.AKT.ON",
-        "mv_eur": 267159.0,
-        "pl": 90496.96,
+        "mv_eur": 270100.2,
+        "pl": 93438.16,
         "qty": null
       },
       {
         "isin": "AU000000BHP4",
         "name": "BHP GROUP LTD.    DL -,50",
-        "mv_eur": 47278.11,
-        "pl": 9664.24,
+        "mv_eur": 47478.25,
+        "pl": 9866.64,
         "qty": null
       },
       {
         "isin": "BE0974293251",
         "name": "ANHEUSER-BUSCH INBEV",
-        "mv_eur": 166818.9,
-        "pl": 8730.8,
+        "mv_eur": 165105.8,
+        "pl": 7017.7,
         "qty": null
       },
       {
         "isin": "CA82509L1076",
         "name": "SHOPIFY A SUB.VTG",
-        "mv_eur": 125328.05,
-        "pl": 43999.74,
+        "mv_eur": 121644.06,
+        "pl": 39935.79,
         "qty": null
       },
       {
         "isin": "CH0011075394",
         "name": "ZURICH INSUR.GR.NA.SF0,10",
-        "mv_eur": 36932.56,
-        "pl": 8062.17,
+        "mv_eur": 37002.24,
+        "pl": 8183.82,
         "qty": null
       },
       {
         "isin": "CH0012005267",
         "name": "NOVARTIS NAM.     SF 0,49",
-        "mv_eur": 162784.46,
-        "pl": 20373.9,
+        "mv_eur": 159001.32,
+        "pl": 16847.13,
         "qty": null
       },
       {
         "isin": "CH0038863350",
         "name": "NESTLE NAM.        SF-,10",
-        "mv_eur": 39331.16,
-        "pl": 1790.03,
+        "mv_eur": 39026.61,
+        "pl": 1553.06,
         "qty": null
       },
       {
         "isin": "CH1499059983",
         "name": "ROCHE HOLDING PS SF -,001",
-        "mv_eur": 208476.55,
-        "pl": 66601.12,
+        "mv_eur": 207895.26,
+        "pl": 66275.24,
         "qty": null
       },
       {
         "isin": "DE0005140008",
         "name": "DEUTSCHE BANK AG NA O.N.",
-        "mv_eur": 242189.36,
-        "pl": 43737.02,
+        "mv_eur": 242906.84,
+        "pl": 44454.5,
         "qty": null
       },
       {
         "isin": "DE0005190003",
         "name": "BAY.MOTOREN WERKE AG ST",
-        "mv_eur": 26631.64,
-        "pl": -8055.79,
+        "mv_eur": 26568.08,
+        "pl": -8119.35,
         "qty": null
       },
       {
         "isin": "DE0005552004",
         "name": "DHL AG",
-        "mv_eur": 177675.0,
-        "pl": 38421.58,
+        "mv_eur": 180147.0,
+        "pl": 40893.58,
         "qty": null
       },
       {
         "isin": "DE0005557508",
         "name": "DT.TELEKOM AG NA",
-        "mv_eur": 121710.6,
-        "pl": -1520.31,
+        "mv_eur": 120596.85,
+        "pl": -2634.06,
         "qty": null
       },
       {
         "isin": "DE0006231004",
         "name": "INFINEON TECH.AG NA O.N.",
-        "mv_eur": 94373.3,
-        "pl": -15602.96,
+        "mv_eur": 96391.4,
+        "pl": -13584.86,
         "qty": null
       },
       {
         "isin": "DE0007030009",
         "name": "RHEINMETALL AG",
-        "mv_eur": 60914.7,
-        "pl": -56484.99,
+        "mv_eur": 59628.8,
+        "pl": -57770.89,
         "qty": null
       },
       {
         "isin": "DE0007100000",
         "name": "MERCEDES-BENZ GRP NA O.N.",
-        "mv_eur": 25862.8,
-        "pl": -11679.6,
+        "mv_eur": 25534.12,
+        "pl": -12008.28,
         "qty": null
       },
       {
         "isin": "DE0007164600",
         "name": "SAP SE O.N.",
-        "mv_eur": 195248.72,
-        "pl": -38827.56,
+        "mv_eur": 191975.28,
+        "pl": -42101.0,
         "qty": null
       },
       {
         "isin": "DE0007236101",
         "name": "SIEMENS AG  NA O.N.",
-        "mv_eur": 269524.2,
-        "pl": 62997.28,
+        "mv_eur": 269844.3,
+        "pl": 63317.38,
         "qty": null
       },
       {
         "isin": "DE0007664039",
         "name": "VOLKSWAGEN AG VZO O.N.",
-        "mv_eur": 25930.8,
-        "pl": -9092.13,
+        "mv_eur": 26013.96,
+        "pl": -9008.97,
         "qty": null
       },
       {
         "isin": "DE0008404005",
         "name": "ALLIANZ SE NA O.N.",
-        "mv_eur": 265064.8,
-        "pl": 65129.94,
+        "mv_eur": 267009.6,
+        "pl": 67074.74,
         "qty": null
       },
       {
         "isin": "DE0008430026",
         "name": "MUENCH.RUECKVERS. NA O.N.",
-        "mv_eur": 105372.0,
-        "pl": 17693.44,
+        "mv_eur": 105012.0,
+        "pl": 17333.44,
         "qty": null
       },
       {
         "isin": "DE000A1ML7J1",
         "name": "VONOVIA SE NA O.N.",
-        "mv_eur": 23144.79,
-        "pl": -18294.42,
+        "mv_eur": 22845.56,
+        "pl": -18593.65,
         "qty": null
       },
       {
         "isin": "DE000BASF111",
         "name": "BASF SE NA O.N.",
-        "mv_eur": 153793.22,
-        "pl": -231.83,
+        "mv_eur": 155253.86,
+        "pl": 1228.81,
         "qty": null
       },
       {
         "isin": "DE000CBK1001",
         "name": "COMMERZBANK AG",
-        "mv_eur": 171550.17,
-        "pl": -9585.09,
+        "mv_eur": 168662.12,
+        "pl": -12473.14,
         "qty": null
       },
       {
         "isin": "DE000DTR0CK8",
         "name": "DAIMLER TRUCK HLDG NA ON",
-        "mv_eur": 126033.0,
-        "pl": 13723.37,
+        "mv_eur": 123160.62,
+        "pl": 10850.99,
         "qty": null
       },
       {
         "isin": "DE000ENAG999",
         "name": "E.ON SE NA O.N.",
-        "mv_eur": 117773.44,
-        "pl": 14911.48,
+        "mv_eur": 118178.91,
+        "pl": 15316.95,
         "qty": null
       },
       {
         "isin": "DE000ENER6Y0",
         "name": "SIEMENS ENERGY AG NA O.N.",
-        "mv_eur": 240505.24,
-        "pl": 19228.12,
+        "mv_eur": 244944.84,
+        "pl": 23667.72,
         "qty": null
       },
       {
         "isin": "DE000PAG9113",
         "name": "DR.ING.H.C.F.PORSCHE VZO",
-        "mv_eur": 21681.87,
-        "pl": -10368.53,
+        "mv_eur": 21273.84,
+        "pl": -10776.56,
         "qty": null
       },
       {
         "isin": "DK0062498333",
         "name": "NOVO-NORDISK AS B  DK 0,1",
-        "mv_eur": 14530.3,
-        "pl": -26758.29,
+        "mv_eur": 14512.08,
+        "pl": -26776.23,
         "qty": null
       },
       {
         "isin": "ES0113900J37",
         "name": "BCO SANTANDER N.EO0,5",
-        "mv_eur": 244215.7,
-        "pl": 89657.81,
+        "mv_eur": 243006.05,
+        "pl": 88448.16,
         "qty": null
       },
       {
         "isin": "ES0144580Y14",
         "name": "IBERDROLA INH.    EO -,75",
-        "mv_eur": 175931.8,
-        "pl": 26562.23,
+        "mv_eur": 178205.8,
+        "pl": 28836.23,
         "qty": null
       },
       {
         "isin": "ES0148396007",
         "name": "INDITEX INH.      EO 0,03",
-        "mv_eur": 249747.76,
-        "pl": 32776.76,
+        "mv_eur": 246340.56,
+        "pl": 29369.56,
         "qty": null
       },
       {
         "isin": "ES0178430E18",
         "name": "TELEFONICA INH.      EO 1",
-        "mv_eur": 109140.36,
-        "pl": -22856.53,
+        "mv_eur": 106985.44,
+        "pl": -25011.45,
         "qty": null
       },
       {
         "isin": "FI0009000681",
         "name": "NOKIA OYJ EO-,06",
-        "mv_eur": 250835.17,
-        "pl": 96258.49,
+        "mv_eur": 264955.51,
+        "pl": 110378.83,
         "qty": null
       },
       {
         "isin": "FI4000297767",
         "name": "NORDEA BANK ABP",
-        "mv_eur": 131292.86,
-        "pl": -234.29,
+        "mv_eur": 130523.64,
+        "pl": -1003.51,
         "qty": null
       },
       {
         "isin": "FR0000045072",
         "name": "CREDIT AGRICOLE INH. EO 3",
-        "mv_eur": 110152.24,
-        "pl": -245.93,
+        "mv_eur": 109940.68,
+        "pl": -457.49,
         "qty": null
       },
       {
         "isin": "FR0000052292",
         "name": "HERMES INTERNATIONAL O.N.",
-        "mv_eur": 24386.5,
-        "pl": -16634.24,
+        "mv_eur": 24111.0,
+        "pl": -16909.74,
         "qty": null
       },
       {
         "isin": "FR0000120073",
         "name": "AIR LIQUIDE INH. EO 5,50",
-        "mv_eur": 271815.36,
-        "pl": 41486.28,
+        "mv_eur": 272268.48,
+        "pl": 41939.4,
         "qty": null
       },
       {
         "isin": "FR0000120271",
         "name": "TOTALENERGIES SE  EO 2,50",
-        "mv_eur": 235837.12,
-        "pl": 17539.34,
+        "mv_eur": 237578.28,
+        "pl": 19280.5,
         "qty": null
       },
       {
         "isin": "FR0000120321",
         "name": "L OREAL    INH.    EO 0,2",
-        "mv_eur": 53256.0,
-        "pl": 6619.79,
+        "mv_eur": 53532.0,
+        "pl": 6895.79,
         "qty": null
       },
       {
         "isin": "FR0000120578",
         "name": "SANOFI SA INHABER    EO 2",
-        "mv_eur": 57418.2,
-        "pl": -1819.62,
+        "mv_eur": 57594.6,
+        "pl": -1643.22,
         "qty": null
       },
       {
         "isin": "FR0000120628",
         "name": "AXA S.A. INH.     EO 2,29",
-        "mv_eur": 206232.42,
-        "pl": 33185.71,
+        "mv_eur": 205692.78,
+        "pl": 32646.07,
         "qty": null
       },
       {
         "isin": "FR0000120644",
         "name": "DANONE S.A. EO -,25",
-        "mv_eur": 33702.2,
-        "pl": 1967.4,
+        "mv_eur": 33153.4,
+        "pl": 1418.6,
         "qty": null
       },
       {
         "isin": "FR0000121014",
         "name": "LVMH               EO 0,3",
-        "mv_eur": 31675.05,
-        "pl": -20335.34,
+        "mv_eur": 31264.25,
+        "pl": -20746.14,
         "qty": null
       },
       {
         "isin": "FR0000121329",
         "name": "THALES S.A.          EO 3",
-        "mv_eur": 48796.8,
-        "pl": 18020.35,
+        "mv_eur": 48531.6,
+        "pl": 17755.15,
         "qty": null
       },
       {
         "isin": "FR0000121667",
         "name": "ESSILORLUXO. INH. EO -,18",
-        "mv_eur": 164964.3,
-        "pl": -98695.46,
+        "mv_eur": 160104.0,
+        "pl": -103555.76,
         "qty": null
       },
       {
         "isin": "FR0000121972",
         "name": "SCHNEIDER ELEC. INH. EO 4",
-        "mv_eur": 111421.2,
-        "pl": -9024.94,
+        "mv_eur": 114027.1,
+        "pl": -6419.04,
         "qty": null
       },
       {
         "isin": "FR0000125007",
         "name": "ST GOBAIN            EO 4",
-        "mv_eur": 124034.56,
-        "pl": -29018.22,
+        "mv_eur": 122037.76,
+        "pl": -31015.02,
         "qty": null
       },
       {
         "isin": "FR0000125338",
         "name": "CAPGEMINI SE INH. EO 8",
-        "mv_eur": 18262.5,
-        "pl": -9393.28,
+        "mv_eur": 17925.0,
+        "pl": -9730.78,
         "qty": null
       },
       {
         "isin": "FR0000125486",
         "name": "VINCI S.A. INH.   EO 2,50",
-        "mv_eur": 162137.0,
-        "pl": -5248.11,
+        "mv_eur": 161645.25,
+        "pl": -5739.86,
         "qty": null
       },
       {
         "isin": "FR0000130809",
         "name": "STE GENERALE INH. EO 1,25",
-        "mv_eur": 122560.48,
-        "pl": -8683.65,
+        "mv_eur": 122865.12,
+        "pl": -8379.01,
         "qty": null
       },
       {
         "isin": "FR0000131104",
         "name": "BNP PARIBAS INH.     EO 2",
-        "mv_eur": 193951.2,
-        "pl": 47081.5,
+        "mv_eur": 192727.4,
+        "pl": 45857.7,
         "qty": null
       },
       {
         "isin": "FR0000133308",
         "name": "ORANGE INH.          EO 4",
-        "mv_eur": 138127.82,
-        "pl": -26603.86,
+        "mv_eur": 137232.92,
+        "pl": -27498.76,
         "qty": null
       },
       {
         "isin": "FR0010208488",
         "name": "ENGIE S.A. INH.      EO 1",
-        "mv_eur": 138410.64,
-        "pl": 46115.52,
+        "mv_eur": 139738.32,
+        "pl": 47443.2,
         "qty": null
       },
       {
         "isin": "FR0013326246",
         "name": "URW (STAPLED SHS)  EO-,05",
-        "mv_eur": 34942.5,
-        "pl": 6820.18,
+        "mv_eur": 34732.5,
+        "pl": 6610.18,
         "qty": null
       },
       {
         "isin": "GB0002875804",
         "name": "BRIT.AMER.TOBACCO  LS-,25",
-        "mv_eur": 659864.91,
-        "pl": 89390.88,
+        "mv_eur": 661547.04,
+        "pl": 91107.17,
         "qty": null
       },
       {
         "isin": "GB0005405286",
         "name": "HSBC HLDGS PLC     DL-,50",
-        "mv_eur": 636748.36,
-        "pl": 134613.06,
+        "mv_eur": 631993.11,
+        "pl": 129887.88,
         "qty": null
       },
       {
         "isin": "GB0007188757",
         "name": "RIO TINTO PLC      LS-,10",
-        "mv_eur": 97344.12,
-        "pl": -15499.14,
+        "mv_eur": 98915.84,
+        "pl": -13920.66,
         "qty": null
       },
       {
         "isin": "GB0007980591",
         "name": "BP PLC             DL-,25",
-        "mv_eur": 38154.4,
-        "pl": 9889.84,
+        "mv_eur": 38899.11,
+        "pl": 10636.25,
         "qty": null
       },
       {
         "isin": "GB0009895292",
         "name": "ASTRAZENECA PLC    DL-,25",
-        "mv_eur": 33624.01,
-        "pl": 5354.2,
+        "mv_eur": 33357.14,
+        "pl": 5089.02,
         "qty": null
       },
       {
         "isin": "GB00BP6MXD84",
         "name": "SHELL PLC           EO-07",
-        "mv_eur": 155907.18,
-        "pl": 29138.81,
+        "mv_eur": 157671.36,
+        "pl": 30902.99,
         "qty": null
       },
       {
         "isin": "GB00BVZK7T90",
         "name": "UNILEVER PLC     LS -,035",
-        "mv_eur": 135593.84,
-        "pl": 12395.27,
+        "mv_eur": 134026.54,
+        "pl": 10827.97,
         "qty": null
       },
       {
         "isin": "IE000IVNQZ81",
         "name": "TE CONNECTIVITY   DL-,01",
-        "mv_eur": 46592.51,
-        "pl": 15355.33,
+        "mv_eur": 46193.38,
+        "pl": 14779.6,
         "qty": null
       },
       {
         "isin": "IE00B4BNMY34",
         "name": "ACCENTURE A   DL-,0000225",
-        "mv_eur": 48193.35,
-        "pl": -23643.95,
+        "mv_eur": 47766.41,
+        "pl": -24477.03,
         "qty": null
       },
       {
         "isin": "IE00B8KQN827",
         "name": "EATON CORP.PLC    DL -,01",
-        "mv_eur": 122151.1,
-        "pl": -21010.39,
+        "mv_eur": 124552.86,
+        "pl": -19418.01,
         "qty": null
       },
       {
         "isin": "IE00BTN1Y115",
         "name": "MEDTRONIC PLC    DL-,0001",
-        "mv_eur": 55469.41,
-        "pl": 4211.25,
+        "mv_eur": 55391.29,
+        "pl": 3843.34,
         "qty": null
       },
       {
         "isin": "IT0000062072",
         "name": "GENERALI S.P.A.",
-        "mv_eur": 144103.59,
-        "pl": 58344.74,
+        "mv_eur": 144397.08,
+        "pl": 58638.23,
         "qty": null
       },
       {
         "isin": "IT0003128367",
         "name": "ENEL S.P.A.          EO 1",
-        "mv_eur": 195381.34,
-        "pl": 42947.16,
+        "mv_eur": 195583.64,
+        "pl": 43149.46,
         "qty": null
       },
       {
         "isin": "IT0003132476",
         "name": "ENI S.P.A.",
-        "mv_eur": 147497.64,
-        "pl": 29970.52,
+        "mv_eur": 148642.2,
+        "pl": 31115.08,
         "qty": null
       },
       {
         "isin": "IT0005239360",
         "name": "UNICREDIT",
-        "mv_eur": 191499.0,
-        "pl": 54070.08,
+        "mv_eur": 189608.88,
+        "pl": 52179.96,
         "qty": null
       },
       {
         "isin": "JE00B4T3BW64",
         "name": "GLENCORE PLC      DL -,01",
-        "mv_eur": 100804.42,
-        "pl": -23526.07,
+        "mv_eur": 101252.77,
+        "pl": -23070.28,
         "qty": null
       },
       {
         "isin": "JP3122400009",
         "name": "ADVANTEST CORP.",
-        "mv_eur": 249620.62,
-        "pl": 79168.95,
+        "mv_eur": 265759.72,
+        "pl": 94558.98,
         "qty": null
       },
       {
         "isin": "JP3143600009",
         "name": "ITOCHU CORP.",
-        "mv_eur": 40085.63,
-        "pl": 13246.47,
+        "mv_eur": 40541.2,
+        "pl": 13584.09,
         "qty": null
       },
       {
         "isin": "JP3242800005",
         "name": "CANON INC.",
-        "mv_eur": 72911.54,
-        "pl": -2221.5,
+        "mv_eur": 73319.96,
+        "pl": -2143.26,
         "qty": null
       },
       {
         "isin": "JP3436100006",
         "name": "SOFTBANK GROUP CORP.",
-        "mv_eur": 30433.82,
-        "pl": -17667.99,
+        "mv_eur": 31637.86,
+        "pl": -16675.34,
         "qty": null
       },
       {
         "isin": "JP3571400005",
         "name": "TOKYO ELECTRON LTD",
-        "mv_eur": 106189.9,
-        "pl": -20578.4,
+        "mv_eur": 113183.11,
+        "pl": -14142.29,
         "qty": null
       },
       {
         "isin": "JP3633400001",
         "name": "TOYOTA MOTOR CORP.",
-        "mv_eur": 51916.54,
-        "pl": 12563.83,
+        "mv_eur": 52529.93,
+        "pl": 13004.28,
         "qty": null
       },
       {
         "isin": "JP3893600001",
         "name": "MITSUI + CO.",
-        "mv_eur": 80570.06,
-        "pl": 28135.67,
+        "mv_eur": 82097.95,
+        "pl": 29433.13,
         "qty": null
       },
       {
         "isin": "JP3898400001",
         "name": "MITSUBISHI CORP.",
-        "mv_eur": 116592.51,
-        "pl": -5826.76,
+        "mv_eur": 120217.09,
+        "pl": -2740.17,
         "qty": null
       },
       {
         "isin": "JP3902900004",
         "name": "MITSUBISHI UFJ FINL GRP",
-        "mv_eur": 131442.5,
-        "pl": 3832.53,
+        "mv_eur": 134294.92,
+        "pl": 6124.15,
         "qty": null
       },
       {
         "isin": "NL0000009165",
         "name": "HEINEKEN          EO 1,60",
-        "mv_eur": 34805.9,
-        "pl": 3273.0,
+        "mv_eur": 34650.48,
+        "pl": 3117.58,
         "qty": null
       },
       {
         "isin": "NL0000235190",
         "name": "AIRBUS SE",
-        "mv_eur": 56971.98,
-        "pl": 20141.01,
+        "mv_eur": 56314.32,
+        "pl": 19483.35,
         "qty": null
       },
       {
         "isin": "NL0009538784",
         "name": "NXP SEMICONDUCTORS EO-,20",
-        "mv_eur": 120120.31,
-        "pl": -13739.97,
+        "mv_eur": 122975.04,
+        "pl": -11642.04,
         "qty": null
       },
       {
         "isin": "NL0010273215",
         "name": "ASML HOLDING    EO -,09",
-        "mv_eur": 524724.0,
-        "pl": -66510.5,
+        "mv_eur": 535236.0,
+        "pl": -55998.5,
         "qty": null
       },
       {
         "isin": "NL0011821202",
         "name": "ING GROEP NV      EO -,01",
-        "mv_eur": 686254.89,
-        "pl": 145798.47,
+        "mv_eur": 689014.46,
+        "pl": 148558.04,
         "qty": null
       },
       {
         "isin": "NL0015000IY2",
         "name": "UNIVERSAL MUSIC GROUP EO1",
-        "mv_eur": 25741.44,
-        "pl": -9349.55,
+        "mv_eur": 25387.2,
+        "pl": -9703.79,
         "qty": null
       },
       {
         "isin": "NL0015002MS2",
         "name": "MAGNUM I.C.CO. EO 1",
-        "mv_eur": 42347.77,
-        "pl": 9350.08,
+        "mv_eur": 42282.0,
+        "pl": 9284.31,
         "qty": null
       },
       {
         "isin": "US00287Y1091",
         "name": "ABBVIE INC.        DL-,01",
-        "mv_eur": 245734.7,
-        "pl": 79380.87,
+        "mv_eur": 246463.6,
+        "pl": 79169.27,
         "qty": null
       },
       {
         "isin": "US02079K1079",
         "name": "ALPHABET INC.CL.C DL-,001",
-        "mv_eur": 501571.52,
-        "pl": -33669.46,
+        "mv_eur": 540214.12,
+        "pl": 1947.1,
         "qty": null
       },
       {
         "isin": "US0231351067",
         "name": "AMAZON.COM INC.    DL-,01",
-        "mv_eur": 183049.1,
-        "pl": 9575.5,
+        "mv_eur": 187430.7,
+        "pl": 12976.35,
         "qty": null
       },
       {
         "isin": "US0378331005",
         "name": "APPLE INC.",
-        "mv_eur": 231390.14,
-        "pl": 84557.65,
+        "mv_eur": 229751.79,
+        "pl": 82089.17,
         "qty": null
       },
       {
         "isin": "US0605051046",
         "name": "BANK AMERICA      DL 0,01",
-        "mv_eur": 49969.36,
-        "pl": 2012.1,
+        "mv_eur": 49811.51,
+        "pl": 1583.12,
         "qty": null
       },
       {
         "isin": "US11135F1012",
         "name": "BROADCOM INC.     DL-,001",
-        "mv_eur": 419137.18,
-        "pl": 17537.94,
+        "mv_eur": 437646.99,
+        "pl": 33777.26,
         "qty": null
       },
       {
         "isin": "US17275R1023",
         "name": "CISCO SYSTEMS    DL-,001",
-        "mv_eur": 133768.75,
-        "pl": 57108.42,
+        "mv_eur": 136036.07,
+        "pl": 58942.33,
         "qty": null
       },
       {
         "isin": "US30233Q1085",
         "name": "EXX.HO.COR. O.N.",
-        "mv_eur": 115381.73,
-        "pl": 35324.96,
+        "mv_eur": 116990.26,
+        "pl": 36480.88,
         "qty": null
       },
       {
         "isin": "US30303M1027",
         "name": "META PLATF.  A DL-,000006",
-        "mv_eur": 111539.14,
-        "pl": -6848.53,
+        "mv_eur": 112974.06,
+        "pl": -6082.93,
         "qty": null
       },
       {
         "isin": "US4592001014",
         "name": "INTL BUS. MACH.    DL-,20",
-        "mv_eur": 84813.68,
-        "pl": 7549.61,
+        "mv_eur": 84316.75,
+        "pl": 6615.86,
         "qty": null
       },
       {
         "isin": "US46625H1005",
         "name": "JPMORGAN CHASE       DL 1",
-        "mv_eur": 262158.67,
-        "pl": 32925.71,
+        "mv_eur": 263110.2,
+        "pl": 32581.24,
         "qty": null
       },
       {
         "isin": "US4781601046",
         "name": "JOHNSON + JOHNSON    DL 1",
-        "mv_eur": 160679.54,
-        "pl": 39668.28,
+        "mv_eur": 158919.36,
+        "pl": 37223.95,
         "qty": null
       },
       {
         "isin": "US5324571083",
         "name": "ELI LILLY",
-        "mv_eur": 47093.61,
-        "pl": 16180.15,
+        "mv_eur": 47425.85,
+        "pl": 16337.62,
         "qty": null
       },
       {
         "isin": "US5949181045",
         "name": "MICROSOFT    DL-,00000625",
-        "mv_eur": 109927.69,
-        "pl": 17400.98,
+        "mv_eur": 109281.85,
+        "pl": 16232.03,
         "qty": null
       },
       {
         "isin": "US5951121038",
         "name": "MICRON TECHN. INC. DL-,10",
-        "mv_eur": 105267.24,
-        "pl": -16498.01,
+        "mv_eur": 112982.06,
+        "pl": -9471.6,
         "qty": null
       },
       {
         "isin": "US67066G1040",
         "name": "NVIDIA CORP.      DL-,001",
-        "mv_eur": 228496.63,
-        "pl": 15500.74,
+        "mv_eur": 232933.95,
+        "pl": 18733.86,
         "qty": null
       },
       {
         "isin": "US68389X1054",
         "name": "ORACLE CORP.       DL-,01",
-        "mv_eur": 59932.87,
-        "pl": -79568.13,
+        "mv_eur": 62133.92,
+        "pl": -78155.77,
         "qty": null
       },
       {
         "isin": "US7427181091",
         "name": "PROCTER GAMBLE",
-        "mv_eur": 90068.28,
-        "pl": 2065.42,
+        "mv_eur": 90629.9,
+        "pl": 2129.51,
         "qty": null
       },
       {
         "isin": "US7960508882",
         "name": "SAMS.EL.0,5SP.GDRS144A/95",
-        "mv_eur": 91155.9,
-        "pl": 60267.71,
+        "mv_eur": 98069.5,
+        "pl": 67006.68,
         "qty": null
       },
       {
         "isin": "US8740391003",
         "name": "TAIWAN SEMICON.MANU.ADR/5",
-        "mv_eur": 772926.2,
-        "pl": 178085.48,
+        "mv_eur": 803760.26,
+        "pl": 205556.54,
         "qty": null
       }
     ],
@@ -13533,7 +13566,6 @@
     "hhi": 63.9,
     "top10_weight": 18.8,
     "win_rate": 64.2,
-    "run_date": "2026-12-02",
     "holdings": [
       {
         "isin": "AT0000652011",
