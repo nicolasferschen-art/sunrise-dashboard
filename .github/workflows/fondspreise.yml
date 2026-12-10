@@ -6,6 +6,11 @@ on:
     # OeKB publiziert NAV bis ~16 Uhr, 17 Uhr ist sicher
     - cron: "0 16 * * 1-5"
   workflow_dispatch:  # Manueller Start jederzeit möglich
+    inputs:
+      extra_rows:
+        description: 'Optional: Kurse nachtragen, z.B. AT0000A1QA38,2026-12-09,225.53; AT0000A1Z882,2026-12-09,197.85'
+        required: false
+        default: ''
 
 jobs:
   update-fondspreise:
@@ -28,6 +33,7 @@ jobs:
         env:
           PARQET_USER: ${{ secrets.PARQET_USER }}
           PARQET_PASS: ${{ secrets.PARQET_PASS }}
+          EXTRA_ROWS: ${{ github.event.inputs.extra_rows }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: python fondspreise.py
