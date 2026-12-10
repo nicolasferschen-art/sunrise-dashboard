@@ -27,6 +27,8 @@ ISINS = {
 PARQET_USER     = os.environ["PARQET_USER"]
 PARQET_PASS     = os.environ["PARQET_PASS"]
 PARQET_QUOTES   = "https://quotes-worker.parqet.com/vendors/quotes"
+# Eigener User-Agent – von Parqet empfohlen (Bot-Schutz blockt Standard-UAs mit Fehler 1010)
+PARQET_UA       = "Sunrise-Kursupload/1.0"
 WIENERBORSE_URL = "https://www.wienerborse.at/marktdaten/fondsdaten-der-oekb/preisdaten/"
 
 # Für GitHub-Issue-Benachrichtigungen (optional, gesetzt via Actions-Env)
@@ -49,7 +51,7 @@ def missing_weekdays(last: date, today: date) -> list:
 def parqet_last_date(isin: str):
     """Letztes Kursdatum bei Parqet – None, wenn die Abfrage scheitert (z.B. HTTP 403)."""
     token = base64.b64encode(f"{PARQET_USER}:{PARQET_PASS}".encode()).decode()
-    req = Request(f"{PARQET_QUOTES}/{isin}", headers={"Authorization": f"Basic {token}"})
+    req = Request(f"{PARQET_QUOTES}/{isin}", headers={"Authorization": f"Basic {token}", "User-Agent": PARQET_UA})
     try:
         with urlopen(req, timeout=15) as resp:
             data = json.loads(resp.read())
@@ -116,6 +118,27 @@ def fetch_nav_wienerborse(isin: str, target_date: date):
         return None
     return price
 
+def parse_extra_rows(text: str) -> list:
+    """Manuelle Nachträge: "ISIN,JJJJ-MM-TT,Preis" – mehrere mit ; oder Zeilenumbruch getrennt."""
+    rows = []
+    for part in re.split(r"[;\n]+", text or ""):
+        part = part.strip()
+        if not part:
+            continue
+        try:
+            isin, d, price = [x.strip() for x in part.split(",")]
+            if isin not in ISINS:
+                raise ValueError(f"unbekannte ISIN {isin}")
+            day = date.fromisoformat(d)
+            value = float(price)
+            if value <= 0:
+                raise ValueError("Preis muss > 0 sein")
+        except ValueError as e:
+            print(f"  ❌ Ungültiger Nachtrag '{part}': {e}")
+            sys.exit(1)
+        rows.append({"isin": isin, "date": day.isoformat(), "price": value})
+    return rows
+
 def upload_to_parqet(rows: list) -> int:
     csv_content = "Isin,Date,Price\n" + "".join(
         f"{r['isin']},{r['date']},{r['price']}\n" for r in rows
@@ -128,6 +151,7 @@ def upload_to_parqet(rows: list) -> int:
     result = subprocess.run(
         ["curl", "-s", "-o", body_file, "-w", "%{http_code}",
          "-X", "POST", PARQET_QUOTES,
+         "-A", PARQET_UA,
          "-u", f"{PARQET_USER}:{PARQET_PASS}",
          "-F", f"file=@{tmp}"],
         capture_output=True, text=True
@@ -191,15 +215,26 @@ def main():
         missing[isin] = days
         print(f"  {isin}: letzter Eintrag {last} → {len(days)} fehlende(r) Tag(e)")
 
+    # Manuelle Nachträge (z.B. Tage, die die Wienerbörse nicht mehr anzeigt)
+    extra_rows = parse_extra_rows(os.environ.get("EXTRA_ROWS", ""))
+    if extra_rows:
+        print("\n── Manuelle Nachträge ──")
+        for r in extra_rows:
+            print(f"  ➕ {r['isin']}: {r['date']} → {r['price']} EUR")
+            d = date.fromisoformat(r["date"])
+            if d in missing.get(r["isin"], []):
+                missing[r["isin"]].remove(d)
+
     all_missing = sorted(set(d for days in missing.values() for d in days))
-    if not all_missing:
+    if not all_missing and not extra_rows:
         print("\n✅  Alles aktuell.")
         return
 
     # Schritt 2: NAV holen
     print("\n── Schritt 2: NAV von Wienerbörse holen ──")
-    rows = []
-    results = {}
+    rows = list(extra_rows)
+    results = {f"{r['isin']} {r['date']}": {"status": "ok", "price": r["price"], "date": r["date"], "source": "manuell"}
+               for r in extra_rows}
     skipped_days = []
 
     for target_date in all_missing:
