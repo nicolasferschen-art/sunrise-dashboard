@@ -339,13 +339,6 @@
         "note": "Heute (Inventarblatt)"
       }
     ],
-    "changes": {
-      "added": [],
-      "removed": [],
-      "increased": [],
-      "decreased": [],
-      "date_prev": null
-    },
     "prev_holdings": [
       {
         "isin": "AT000000ETS9",
@@ -2294,6 +2287,7 @@
     "hhi": 119.4,
     "top10_weight": 27.2,
     "win_rate": 79.1,
+    "run_date": "2026-12-11",
     "holdings": [
       {
         "isin": "AT000000ETS9",
@@ -6516,42 +6510,6 @@
         "note": "Heute (Inventarblatt)"
       }
     ],
-    "changes": {
-      "added": [
-        {
-          "isin": "BMG162371022",
-          "name": "BROOKFIELD CORP.LTD A",
-          "country": "Bermuda",
-          "sector": "Lending",
-          "currency": "EUR",
-          "mv_eur": 216678.87,
-          "pl": 26868.26,
-          "weight": 0.36,
-          "cost": null,
-          "price": 52.866576,
-          "pct_nav": 0.36
-        }
-      ],
-      "removed": [
-        {
-          "isin": "CA11271J1075",
-          "name": "BROOKFIELD CORP. CL.A",
-          "country": "Canada",
-          "sector": "Real estate business",
-          "currency": "EUR",
-          "mv_eur": 220321.47,
-          "pl": 30155.89,
-          "weight": 0.36,
-          "cost": null,
-          "price": 52.866576,
-          "perf_1m": 11.01,
-          "pct_nav": 0.36
-        }
-      ],
-      "increased": [],
-      "decreased": [],
-      "date_prev": null
-    },
     "prev_holdings": [
       {
         "isin": "AN8068571086",
@@ -8577,6 +8535,7 @@
     "hhi": 103.9,
     "top10_weight": 24.6,
     "win_rate": 76.4,
+    "run_date": "2026-12-11",
     "holdings": [
       {
         "isin": "AN8068571086",
@@ -12876,13 +12835,6 @@
         "note": "Heute (Inventarblatt)"
       }
     ],
-    "changes": {
-      "added": [],
-      "removed": [],
-      "increased": [],
-      "decreased": [],
-      "date_prev": null
-    },
     "prev_holdings": [
       {
         "isin": "AT0000652011",
@@ -13634,6 +13586,7 @@
     "hhi": 60.6,
     "top10_weight": 18.1,
     "win_rate": 63.2,
+    "run_date": "2026-12-11",
     "holdings": [
       {
         "isin": "AT0000652011",
