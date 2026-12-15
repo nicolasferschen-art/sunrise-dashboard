@@ -339,13 +339,6 @@
         "note": "Heute (Inventarblatt)"
       }
     ],
-    "changes": {
-      "added": [],
-      "removed": [],
-      "increased": [],
-      "decreased": [],
-      "date_prev": null
-    },
     "prev_holdings": [
       {
         "isin": "AT000000ETS9",
@@ -2294,6 +2287,7 @@
     "hhi": 117.6,
     "top10_weight": 26.9,
     "win_rate": 78.3,
+    "run_date": "2026-12-15",
     "holdings": [
       {
         "isin": "AT000000ETS9",
@@ -6516,13 +6510,6 @@
         "note": "Heute (Inventarblatt)"
       }
     ],
-    "changes": {
-      "added": [],
-      "removed": [],
-      "increased": [],
-      "decreased": [],
-      "date_prev": null
-    },
     "prev_holdings": [
       {
         "isin": "AN8068571086",
@@ -8548,6 +8535,7 @@
     "hhi": 102.7,
     "top10_weight": 24.4,
     "win_rate": 76.4,
+    "run_date": "2026-12-15",
     "holdings": [
       {
         "isin": "AN8068571086",
@@ -12847,13 +12835,6 @@
         "note": "Heute (Inventarblatt)"
       }
     ],
-    "changes": {
-      "added": [],
-      "removed": [],
-      "increased": [],
-      "decreased": [],
-      "date_prev": null
-    },
     "prev_holdings": [
       {
         "isin": "AT0000652011",
@@ -13605,6 +13586,7 @@
     "hhi": 59.0,
     "top10_weight": 18.0,
     "win_rate": 61.3,
+    "run_date": "2026-12-15",
     "holdings": [
       {
         "isin": "AT0000652011",
